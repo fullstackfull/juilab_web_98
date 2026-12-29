@@ -8,5 +8,5 @@ namespace Tests\Support;
  */
 final class TheCountryOfThisShop
 {
-    public const SHIPPED = 'SY';
+    public const SHIPPED = 'IT';
 }

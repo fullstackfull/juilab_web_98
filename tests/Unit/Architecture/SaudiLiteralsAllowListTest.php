@@ -282,7 +282,7 @@ class SaudiLiteralsAllowListTest extends TestCase
         // stated beside them, so the two entries of that file count more occurrences, and an account of another country has none of them.
         // Then 30: the money of an Odoo reconciliation is the currency of the company's own market, so the page's riyal is no longer code.
         // Then 19: a shop's own country is written once, in config/home.php, and what stood for it in fifteen files reads it from there.
-        // Then 18: this shop is one of Syria, so that one place does not name Saudi Arabia.
+        // Then 18: this shop is one of Italy, so that one place does not name Saudi Arabia.
         $this->assertCount(18, $toMove, "the number of Saudi defaults the plan still has to move changed. If a default moved to a setting, delete its entry and lower this number; if one was added, that is a regression:\n - " . implode("\n - ", $toMove));
     }
 

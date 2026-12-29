@@ -66,7 +66,7 @@ Sources of the look: `resources/assets/aura-panels/` (panels, built with `bash s
 
 ## What is this shop's own
 
-- **Its country** is Syria (SY, +963, SYP, Asia/Damascus), written once in `config/home.php`. The rows of every table keep it by default from the first
+- **Its country** is Italy (IT, +39, EUR, Europe/Rome; the shop sells between Italy and France), written once in `config/home.php`. The rows of every table keep it by default from the first
   migration on, so it is not moved afterwards. No list and no fallback in the code names a country of its own: ask `App\Services\Storefront\HomeCountry`.
 - **Selling in several countries** is off and is turned on in the panel, under the storefronts (`App\Services\Storefront\MultiCountryMode`). While it is off nobody is
   shown a choice of country.
