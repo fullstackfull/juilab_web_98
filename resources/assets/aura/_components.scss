@@ -5,7 +5,7 @@
 
 body.lk .ml-sections {
   .lk-picture img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  html[dir=ltr] & .lk-turned-ltr, html[dir=rtl] & .lk-turned-rtl { transform: scaleX(-1); }
+  html[dir=ltr] & .lk-turned-ltr, html[dir=rtl] & .lk-turned-rtl { --lk-turn: 180deg; transform: scaleX(-1); }
   h3 { font-size: 1.2rem; }
   .lk-cover { position: absolute; inset: 0; z-index: 2; }
 

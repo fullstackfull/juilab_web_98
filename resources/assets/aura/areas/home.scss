@@ -73,9 +73,7 @@ body.lk .tbs.is-opening { padding-top: 0 !important; .ml-hero { --lk-under: calc
   @include wide {
     .ml-hero__media { inset-block-end: 0; } .ml-hero__cap { width: min(46%, 600px); }
     .ml-hero__media { -webkit-mask: linear-gradient(#000 78%, transparent); }
-    .is-right .lk-picture { -webkit-mask: linear-gradient(to left, transparent 12%, #000 56%); } .is-left .lk-picture { -webkit-mask: linear-gradient(to right, transparent 12%, #000 56%); }
-    // A picture that is turned round with the language turns its own fade with it.
-    html[dir=ltr] & .is-left .lk-turned-ltr, html[dir=rtl] & .is-right .lk-turned-rtl { -webkit-mask: linear-gradient(to left, transparent 12%, #000 56%); } html[dir=ltr] & .is-right .lk-turned-ltr, html[dir=rtl] & .is-left .lk-turned-rtl { -webkit-mask: linear-gradient(to right, transparent 12%, #000 56%); }
+    .is-right .lk-picture { -webkit-mask: linear-gradient(calc(270deg + var(--lk-turn, 0deg)), transparent 12%, #000 56%); } .is-left .lk-picture { -webkit-mask: linear-gradient(calc(90deg + var(--lk-turn, 0deg)), transparent 12%, #000 56%); }
     .is-center { align-items: end; .ml-hero__cap { width: min(100%, 860px); } .ml-hero__media { inset-block-end: 36%; -webkit-mask: linear-gradient(#000 55%, transparent); } }
   }
 }

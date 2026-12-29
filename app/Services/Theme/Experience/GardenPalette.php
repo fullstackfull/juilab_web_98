@@ -20,7 +20,7 @@ final class GardenPalette
             'border' => '#DDD6E2', 'highlight' => '#D2C1DE', 'success' => '#19624D', 'warning' => '#764506', 'error' => '#8E1F3D', 'glass_tint' => '#FEFEFE',
         ],
         self::NIGHT => [
-            'primary' => '#DCCFE7', 'on_primary' => '#321945', 'on_accent' => '#321945', 'background' => '#180B21', 'surface' => '#2F1840', 'surface_alt' => '#662D91',
+            'primary' => '#DCCFE7', 'on_primary' => '#321945', 'on_accent' => '#321945', 'background' => '#180B21', 'surface' => '#2F1840', 'surface_alt' => '#4C226D',
             'muted_text' => '#B5ABBD', 'border' => '#462C5A', 'highlight' => '#D2C1DE', 'success' => '#61DBBF', 'warning' => '#EFCF9E', 'error' => '#F2AFBC',
             'glass_tint' => '#3E2154',
         ],
