@@ -1,4 +1,4 @@
-# التحقق النهائي من جوفلاب (Final validation)
+# التحقق النهائي من جوفيلاب (Final validation)
 
 هذه الصفحة مولّدة من ملفات النتائج بالأمر `php scripts/validation/dashboard.php`، ولا يُكتب فيها رقم باليد. النسخة المرئية: [`dashboard.html`](dashboard.html)، ونقطة الاستعادة: [`BASELINE.md`](BASELINE.md)، وطريقة إضافة نتيجة: [`RESULTS.md`](RESULTS.md).
 

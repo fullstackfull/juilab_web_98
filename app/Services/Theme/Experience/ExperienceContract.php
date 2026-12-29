@@ -62,10 +62,10 @@ final class ExperienceContract
                 'allow_toggle' => self::flag(true),
             ],
             'light' => self::palette([
-                '#662D91', '#FFFFFF', '#C388D9', '#2A1035', '#F7F8FA', '#FFFFFF', '#F1E8F8', '#26122E', '#5F5669', '#E0D8E8', '#BE8FE8', '#1A6650', '#80500A', '#A8283A', '#FFFFFF',
+                '#662D91', '#FFFFFF', '#B296C8', '#1A0B24', '#F9F7FB', '#FFFFFF', '#F0EAF4', '#210E2E', '#645272', '#E0D5E9', '#C9B6D8', '#1A6650', '#80500A', '#A8283A', '#FFFFFF',
             ]),
             'dark' => self::palette([
-                '#D9BCF3', '#2A1035', '#C388D9', '#240C2E', '#180A1E', '#2A1335', '#43214F', '#F8F4FB', '#C9B8D2', '#5E3D6C', '#BE8FE8', '#8ACDBB', '#E8BC72', '#FFB3BC', '#200E28',
+                '#D1C0DE', '#1A0B24', '#B296C8', '#160A20', '#110819', '#200E2D', '#35174B', '#F7F4FA', '#C2B8CA', '#563272', '#C9B6D8', '#8ACDBB', '#E8BC72', '#FFB3BC', '#180B23',
             ]),
             'typography' => [
                 'family_ar' => self::choice(AuraIdentity::ARABIC_ID, [AuraIdentity::ARABIC_ID, 'system']),

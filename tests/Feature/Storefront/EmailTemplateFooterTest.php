@@ -27,7 +27,7 @@ class EmailTemplateFooterTest extends OrderNotificationTestCase
 
     private const COPYRIGHT_IN_ENGLISH = 'Copyright 2026 Aura. All rights reserved.';
 
-    private const COPYRIGHT_IN_ARABIC = 'حقوق النشر 2026 جوفلاب. جميع الحقوق محفوظة.';
+    private const COPYRIGHT_IN_ARABIC = 'حقوق النشر 2026 جوفيلاب. جميع الحقوق محفوظة.';
 
     public function test_a_translated_email_shows_its_own_footer_and_its_own_copyright(): void
     {

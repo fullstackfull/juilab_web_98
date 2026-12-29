@@ -38,7 +38,7 @@ final class Dashboard
     public function markdown(): string
     {
         $totals = $this->report->totals();
-        $text = "# التحقق النهائي من جوفلاب (Final validation)\n\n"
+        $text = "# التحقق النهائي من جوفيلاب (Final validation)\n\n"
             . "هذه الصفحة مولّدة من ملفات النتائج بالأمر `php scripts/validation/dashboard.php`، ولا يُكتب فيها رقم باليد. النسخة المرئية: [`dashboard.html`](dashboard.html)، ونقطة الاستعادة: [`BASELINE.md`](BASELINE.md)، وطريقة إضافة نتيجة: [`RESULTS.md`](RESULTS.md).\n\n"
             . '**' . $this->headline($totals) . "**\n\n";
         foreach ($this->notes() as $note) {

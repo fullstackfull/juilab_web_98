@@ -29,13 +29,13 @@
 [data-k-mirror][hidden], [data-k-when][hidden] { display: none !important; }
 
 // ---- the frames a thing is shown in
-.k-phone { position: relative; width: min(236px, 100%); margin-inline: auto; padding: 8px; border-radius: 38px; background: linear-gradient(160deg, #543868, #24122b 42%, #3f2648); box-shadow: 0 0 0 1px rgb(247 247 250 / .16), 0 34px 60px -30px rgb(0 0 0 / .8); }
-.k-phone__screen { position: relative; display: grid; align-content: start; min-height: 330px; overflow: hidden; border-radius: 30px; background: #f7f7fa; color: #331340; }
-.k-phone__screen::before { content: ""; position: absolute; top: 8px; left: 50%; z-index: 3; width: 62px; height: 17px; margin-left: -31px; border-radius: 9px; background: #24122b; }
-.k-window { overflow: hidden; border-radius: 16px; background: #fdfcfe; color: #331340; box-shadow: 0 0 0 1px rgb(247 247 250 / .16), 0 30px 54px -30px rgb(0 0 0 / .75); }
-.k-window__bar { display: flex; align-items: center; gap: 10px; height: 34px; padding-inline: 12px; background: #eee9f4; }
-.k-window__bar svg { flex: none; width: 24px; height: 12px; color: #92839f; }
-.k-window__address { flex: 1; overflow: hidden; height: 20px; padding-inline: 10px; border-radius: 10px; background: #fdfcfe; color: #624e74; font: 500 11px/20px var(--p-font); direction: ltr; text-align: left; text-overflow: ellipsis; white-space: nowrap; }
+.k-phone { position: relative; width: min(236px, 100%); margin-inline: auto; padding: 8px; border-radius: 38px; background: linear-gradient(160deg, #55376c, #23122f 42%, #3d2550); box-shadow: 0 0 0 1px rgb(245 243 250 / .16), 0 34px 60px -30px rgb(0 0 0 / .8); }
+.k-phone__screen { position: relative; display: grid; align-content: start; min-height: 330px; overflow: hidden; border-radius: 30px; background: #f5f3fa; color: #321646; }
+.k-phone__screen::before { content: ""; position: absolute; top: 8px; left: 50%; z-index: 3; width: 62px; height: 17px; margin-left: -31px; border-radius: 9px; background: #23122f; }
+.k-window { overflow: hidden; border-radius: 16px; background: #fdfcfc; color: #321646; box-shadow: 0 0 0 1px rgb(245 243 250 / .16), 0 30px 54px -30px rgb(0 0 0 / .75); }
+.k-window__bar { display: flex; align-items: center; gap: 10px; height: 34px; padding-inline: 12px; background: #f9f7fa; }
+.k-window__bar svg { flex: none; width: 24px; height: 12px; color: #92849c; }
+.k-window__address { flex: 1; overflow: hidden; height: 20px; padding-inline: 10px; border-radius: 10px; background: #fdfcfc; color: #644d75; font: 500 11px/20px var(--p-font); direction: ltr; text-align: left; text-overflow: ellipsis; white-space: nowrap; }
 
 // ---- which markets it is for, touched one by one: data-k-markets around a list of several answers
 .k-markets .form-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

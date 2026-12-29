@@ -57,7 +57,7 @@ class TheFooterOfEveryReportDocumentNamesTheMarketItWasPrintedForTest extends Te
 
     private const PLATFORM_EMAIL = 'support@aura.test';
 
-    private const KUWAITI_NAME = 'جوفلاب الكويت';
+    private const KUWAITI_NAME = 'جوفيلاب الكويت';
 
     /** The three fields the footer band of a report document prints, and that every one of the nine methods reads. */
     private const THE_FOOTERS_FIELDS = ['company_phone', 'company_email', 'company_name'];

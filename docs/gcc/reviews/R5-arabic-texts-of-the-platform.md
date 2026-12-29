@@ -5745,7 +5745,7 @@ A wrong word here is a promise or a refusal the platform did not mean, so it is 
 | 5720 | مسرح | Stage | a name put together in code | `look_option_stage` (sa, ae, ks) | | |
 | 5721 | تحريري | Editorial | a name put together in code | `look_option_editorial` (sa, ae, ks) | | |
 | 5722 | غامر | Immersive | a name put together in code | `look_option_immersive` (sa, ae, ks) | | |
-| 5723 | جوفلاب | Signature | a name put together in code | `look_option_signature` (sa, ae, ks) | | |
+| 5723 | جوفيلاب | Signature | a name put together in code | `look_option_signature` (sa, ae, ks) | | |
 | 5724 | بسيط | Minimal / Plain | a shared part of the platform | `look_option_minimal` (sa, ae, ks)<br>`plain` (sa, ae, ks)<br>`look_option_plain` (sa, ae, ks) | | |
 | 5725 | بإطار | Framed / Outline | a name put together in code | `look_option_framed` (sa, ae, ks)<br>`look_option_outline` (sa, ae, ks) | | |
 | 5726 | بلاطات | Tiles | the panel of the platform | `look_option_tiles` (sa, ae, ks)<br>`tiles` (sa, ae, ks) | | |
@@ -5776,7 +5776,7 @@ A wrong word here is a promise or a refusal the platform did not mean, so it is 
 | 5751 | التطبيق فقط | App only | a shared part of the platform | `app_only` (sa, ae, ks) | | |
 | 5752 | ما تغيّره هنا يصل إلى تطبيق العميل فقط ولا يغيّر الموقع | What you change here reaches the customer app and leaves the website as it is | a shared part of the platform | `values_changed_here_reach_the_customer_app_and_leave_the_website_as_it_is` (sa, ae, ks) | | |
 | 5753 | أين يُطبَّق التغيير | Where the change applies | a shared part of the platform | `where_the_change_applies` (sa, ae, ks) | | |
-| 5754 | جوفلاب سيجنتشر | Signature | the panel of the platform, the website | `signature` (sa, ae, ks) | | |
+| 5754 | جوفيلاب سيجنتشر | Signature | the panel of the platform, the website | `signature` (sa, ae, ks) | | |
 | 5755 | يرث هذا السوق مظهره من الهوية العامة. أي قيمة تغيّرها هنا تخص هذا السوق وحده. | This market inherits its look from the global brand. A value you change here belongs to this market alone. | a shared part of the platform | `this_market_inherits_its_look_from_the_global_brand` (sa, ae, ks) | | |
 | 5756 | لوحة الألوان | Palette | the panel of the platform | `palette` (sa, ae, ks) | | |
 | 5757 | بعض النصوص صعبة القراءة، ولن يتم النشر قبل إصلاحها | Some text is hard to read. Publishing waits for this. | a shared part of the platform | `some_text_is_hard_to_read_publishing_waits_for_this` (sa, ae, ks) | | |
@@ -6012,12 +6012,12 @@ A wrong word here is a promise or a refusal the platform did not mean, so it is 
 | 5987 | مشترك | Shared | the panel of the platform, the panel of a shop | `shared` (sa, ae, ks)<br>`look_option_shared` (sa, ae, ks) | | |
 | 5988 | لن يعمل النشر المجدول ولا التجميع الليلي حتى تُركَّب مهمة cron على الخادم | Scheduled publishes and nightly rollups will not fire until the cron is installed | a shared part of the platform | `scheduled_publishes_and_nightly_rollups_will_not_fire_until_the_cron_is_installed` (sa, ae, ks) | | |
 | 5989 | لم يُسجَّل أي حدث بعد. زر المتجر مرة واحدة، وإن لم يظهر شيء فتحقّق من أن وسيط التحليلات مضاف إلى مجموعة web | no event has ever been recorded visit the storefront once and if nothing appears check that the analytics middleware is in the web group | a shared part of the platform | `no_event_has_ever_been_recorded_visit_the_storefront_once_and_if_nothing_appears_check_that_the_analytics_middleware_is_in_the_web_group` (sa, ae, ks) | | |
-| 5990 | جوفلاب سيغنتشر غلاس | AURA Signature Glass | a shared part of the platform | `aura_signature_glass` (sa, ae, ks) | | |
-| 5991 | جوفلاب العاجي | AURA Pure Ivory | a shared part of the platform | `aura_pure_ivory` (sa, ae, ks) | | |
-| 5992 | جوفلاب الغابة | AURA Forest | a shared part of the platform | `aura_forest` (sa, ae, ks) | | |
-| 5993 | جوفلاب النعومة | AURA Soft Beauty | a shared part of the platform | `aura_soft_beauty` (sa, ae, ks) | | |
-| 5994 | جوفلاب الاحتفال | AURA Celebration | a shared part of the platform | `aura_celebration` (sa, ae, ks) | | |
-| 5995 | جوفلاب الكلاسيكي | AURA Classic | a shared part of the platform | `aura_classic` (sa, ae, ks) | | |
+| 5990 | جوفيلاب سيغنتشر غلاس | AURA Signature Glass | a shared part of the platform | `aura_signature_glass` (sa, ae, ks) | | |
+| 5991 | جوفيلاب العاجي | AURA Pure Ivory | a shared part of the platform | `aura_pure_ivory` (sa, ae, ks) | | |
+| 5992 | جوفيلاب الغابة | AURA Forest | a shared part of the platform | `aura_forest` (sa, ae, ks) | | |
+| 5993 | جوفيلاب النعومة | AURA Soft Beauty | a shared part of the platform | `aura_soft_beauty` (sa, ae, ks) | | |
+| 5994 | جوفيلاب الاحتفال | AURA Celebration | a shared part of the platform | `aura_celebration` (sa, ae, ks) | | |
+| 5995 | جوفيلاب الكلاسيكي | AURA Classic | a shared part of the platform | `aura_classic` (sa, ae, ks) | | |
 | 5996 | زجاج شفاف مضيء فوق عاجي دافئ وأخضر عميق | Clear, lit glass over warm ivory and deep green | a shared part of the platform | `clear_illuminated_glass_over_warm_ivory_and_deep_green` (sa, ae, ks) | | |
 | 5997 | أسطح عاجية هادئة ومساحات واسعة وزجاج شبه معدوم | Quiet ivory surfaces, wide margins and almost no glass | a shared part of the platform | `quiet_ivory_surfaces_wide_margins_and_almost_no_glass` (sa, ae, ks) | | |
 | 5998 | مشاهد خضراء عميقة بنصوص عاجية | Deep green scenes with ivory type | a shared part of the platform | `deep_green_scenes_with_ivory_type` (sa, ae, ks) | | |
@@ -10548,7 +10548,7 @@ A wrong word here is a promise or a refusal the platform did not mean, so it is 
 | 10523 | جزآن كحلقتي الاسم | Two parts, as the two rings of the name | the panel of the platform | `two_parts_as_the_two_rings_of_the_name` (sa, ae, ks) | | |
 | 10524 | ما حدث، واحدًا تحت الآخر | What happened, one under the other | the panel of the platform | `what_happened_one_under_the_other` (sa, ae, ks) | | |
 | 10525 | ما اسمه، والعمل بترتيبه | What it is called, and the work in its order | the panel of the platform | `what_it_is_called_and_the_work_in_its_order` (sa, ae, ks) | | |
-| 10526 | بماذا تُرسم جوفلاب | What AURA is drawn with | a name put together in code | `what_aura_is_drawn_with` (sa, ae, ks) | | |
+| 10526 | بماذا تُرسم جوفيلاب | What AURA is drawn with | a name put together in code | `what_aura_is_drawn_with` (sa, ae, ks) | | |
 | 10527 | متى يطلب الناس، الأيام بساعاتها | When people order, the days by their hours | the panel of the platform | `when_people_order_the_days_by_their_hours` (sa, ae, ks) | | |
 | 10528 | الكتابة | Writing | the panel of the platform | `writing` (sa, ae, ks) | | |
 | 10529 | الضوء والبودرة | Light and powder | the panel of the platform | `light_and_powder` (sa, ae, ks) | | |
@@ -16625,7 +16625,7 @@ A wrong word here is a promise or a refusal the platform did not mean, so it is 
 | 16600 | ['product_slider', ['title' => ['ar' => 'وصل حديثًا', 'en' => 'New arrivals'], 'source' => 'new_arrival', 'style' => 'rail', 'limit' => 12]], |  | a shared part of the platform | `app/Services/Theme/Starters/definitions/classic.php` | | |
 | 16601 | ['brand_slider', ['title' => ['ar' => 'العلامات التجارية', 'en' => 'Brands'], 'style' => 'grid', 'limit' => 12]], |  | a shared part of the platform | `app/Services/Theme/Starters/definitions/classic.php` | | |
 | 16602 | ['product_slider', ['title' => ['ar' => 'الأعلى تقييمًا', 'en' => 'Top rated'], 'source' => 'top_rated', 'style' => 'list', 'limit' => 6]], |  | a shared part of the platform | `app/Services/Theme/Starters/definitions/classic.php` | | |
-| 16603 | ['slide', ['image' => ['picture' => 'wide-forest'], 'eyebrow' => ['ar' => 'جوفلاب فورست', 'en' => 'AURA Forest'], 'title' => ['ar' => 'عمق الطبيعة في عنايتك', 'en' => 'The depth of nature in your care'], 'button_text' => ['ar' => 'ادخل عالمنا', 'en' => 'Step inside'], 'link' => ['to' => 'collection', 'of' => 'all'], 'align' => 'center', 'overlay' => 50]], |  | a shared part of the platform | `app/Services/Theme/Starters/definitions/forest.php` | | |
+| 16603 | ['slide', ['image' => ['picture' => 'wide-forest'], 'eyebrow' => ['ar' => 'جوفيلاب فورست', 'en' => 'AURA Forest'], 'title' => ['ar' => 'عمق الطبيعة في عنايتك', 'en' => 'The depth of nature in your care'], 'button_text' => ['ar' => 'ادخل عالمنا', 'en' => 'Step inside'], 'link' => ['to' => 'collection', 'of' => 'all'], 'align' => 'center', 'overlay' => 50]], |  | a shared part of the platform | `app/Services/Theme/Starters/definitions/forest.php` | | |
 | 16604 | ['product_slider', ['title' => ['ar' => 'الأكثر مبيعًا', 'en' => 'Best sellers'], 'source' => 'best_selling', 'style' => 'carousel', 'limit' => 10]], |  | a shared part of the platform | `app/Services/Theme/Starters/definitions/forest.php` | | |
 | 16605 | ['banner_strip', ['overlay' => 64, 'image' => ['picture' => 'wide-sand'], 'eyebrow' => ['ar' => 'العطور', 'en' => 'Fragrance'], 'title' => ['ar' => 'أثر يبقى بعدك', 'en' => 'A trace that stays'], 'link' => ['to' => 'category', 'of' => 'fragrance'], 'button_text' => ['ar' => 'اكتشف العطور', 'en' => 'Discover fragrance'], 'width' => 'full', 'height' => 460]], |  | a shared part of the platform | `app/Services/Theme/Starters/definitions/forest.php` | | |
 | 16606 | ['brand_slider', ['title' => ['ar' => 'علاماتنا', 'en' => 'Our brands'], 'style' => 'story', 'limit' => 10]], |  | a shared part of the platform | `app/Services/Theme/Starters/definitions/forest.php` | | |
@@ -16677,7 +16677,7 @@ A wrong word here is a promise or a refusal the platform did not mean, so it is 
 | 16652 | ['interest', ['image' => ['picture' => 'tall-rose'], 'title' => ['ar' => 'إطلالة المساء', 'en' => 'An evening look'], 'link' => ['to' => 'category', 'of' => 'makeup']]], |  | a shared part of the platform | `app/Services/Theme/Starters/parts.php` | | |
 | 16653 | ['interest', ['image' => ['picture' => 'tall-sand'], 'title' => ['ar' => 'عطور تبقى في الذاكرة', 'en' => 'Fragrance to remember'], 'link' => ['to' => 'category', 'of' => 'fragrance']]], |  | a shared part of the platform | `app/Services/Theme/Starters/parts.php` | | |
 | 16654 | 'title' => ['ar' => 'لافتة قصصية', 'en' => 'Editorial banner'], |  | a shared part of the platform | `app/Services/Theme/Starters/parts.php` | | |
-| 16655 | ['split', ['image' => ['picture' => 'wide-ivory'], 'eyebrow' => ['ar' => 'من جوفلاب', 'en' => 'From AURA'], 'title' => ['ar' => 'خذ وقتك مع ما تحب', 'en' => 'Take your time with what you love'], 'body' => ['ar' => 'نجمع لك العناية والمكياج والعطور في مكان واحد، لتختار بهدوء ما يناسبك.', 'en' => 'Care, make-up and fragrance in one place, so you can choose what suits you calmly.'], 'button_text' => ['ar' => 'اقرأ قصتنا', 'en' => 'Read our story'], 'link' => ['to' => 'page', 'of' => 'our-story']]], |  | a shared part of the platform | `app/Services/Theme/Starters/parts.php` | | |
+| 16655 | ['split', ['image' => ['picture' => 'wide-ivory'], 'eyebrow' => ['ar' => 'من جوفيلاب', 'en' => 'From AURA'], 'title' => ['ar' => 'خذ وقتك مع ما تحب', 'en' => 'Take your time with what you love'], 'body' => ['ar' => 'نجمع لك العناية والمكياج والعطور في مكان واحد، لتختار بهدوء ما يناسبك.', 'en' => 'Care, make-up and fragrance in one place, so you can choose what suits you calmly.'], 'button_text' => ['ar' => 'اقرأ قصتنا', 'en' => 'Read our story'], 'link' => ['to' => 'page', 'of' => 'our-story']]], |  | a shared part of the platform | `app/Services/Theme/Starters/parts.php` | | |
 | 16656 | 'title' => ['ar' => 'خطوات العناية', 'en' => 'Steps of care'], |  | a shared part of the platform | `app/Services/Theme/Starters/parts.php` | | |
 | 16657 | 'section' => ['routine', ['eyebrow' => ['ar' => 'دليل العناية', 'en' => 'Care guide'], 'title' => ['ar' => 'ثلاث خطوات كل مساء', 'en' => 'Three steps every evening'], 'style' => 'cards', 'columns' => 3], [ |  | a shared part of the platform | `app/Services/Theme/Starters/parts.php` | | |
 | 16658 | ['step', ['title' => ['ar' => 'نظّف', 'en' => 'Cleanse'], 'body' => ['ar' => 'أزل المكياج وواقي الشمس بلطف.', 'en' => 'Take off make-up and sunscreen gently.']]], |  | a shared part of the platform | `app/Services/Theme/Starters/parts.php` | | |
@@ -16827,7 +16827,7 @@ A wrong word here is a promise or a refusal the platform did not mean, so it is 
 | 16802 | private const MARKETS = ['SA' => 'السعودية', 'AE' => 'الإمارات', 'KW' => 'الكويت', 'QA' => 'قطر', 'BH' => 'البحرين', 'OM' => 'عُمان', 'EG' => 'مصر', 'SY' => 'سوريا']; |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
 | 16803 | Results::PASSED => ['ناجح', 'passed'], Results::FAILED => ['فاشل', 'failed'], Results::BLOCKED => ['ينتظر جهة خارجية', 'blocked'], |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
 | 16804 | Results::NOT_AUTHORIZED => ['غير مصرح به', 'unauthorised'], Results::NOT_APPLICABLE => ['لا ينطبق', 'inapplicable'], Results::NOT_TESTED => ['لم يُختبر', 'untested'], |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
-| 16805 | $text = "# التحقق النهائي من جوفلاب (Final validation)\n\n" |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
+| 16805 | $text = "# التحقق النهائي من جوفيلاب (Final validation)\n\n" |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
 | 16806 | . "هذه الصفحة مولّدة من ملفات النتائج بالأمر `php scripts/validation/dashboard.php`، ولا يُكتب فيها رقم باليد. النسخة المرئية: [`dashboard.html`](dashboard.html)، ونقطة الاستعادة: [`BASELINE.md`](BASELINE.md)، وطريقة إضافة نتيجة: [`RESULTS.md`](RESULTS.md).\n\n" |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
 | 16807 | ['مجموع الوظائف', $totals['all'], ''], ['قابلة للاختبار الآن', $totals['testable'], ''], ['اختُبرت', $totals['tested'], ''], |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
 | 16808 | ['ناجح', $totals[Results::PASSED], 'passed'], ['فاشل', $totals[Results::FAILED], 'failed'], ['لم يُختبر', $totals[Results::NOT_TESTED], 'untested'], |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
@@ -16862,8 +16862,8 @@ A wrong word here is a promise or a refusal the platform did not mean, so it is 
 | 16837 | return '<div class="bar" role="img" aria-label="' . rtrim($said, '، ') . "\">$drawn</div>"; |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
 | 16838 | $part > 0 && $share < 0.1 => 'أقل من 0.1%', |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
 | 16839 | $part < $whole && $share > 99.9 => 'أقل من 100%', |  | a shared part of the platform | `scripts/validation/src/Dashboard.php` | | |
-| 16840 | <title>التحقق النهائي من جوفلاب</title> |  | a shared part of the platform | `scripts/validation/src/dashboard.template.html` | | |
-| 16841 | <div><h1>التحقق النهائي من جوفلاب</h1><p>{{headline}}</p></div> |  | a shared part of the platform | `scripts/validation/src/dashboard.template.html` | | |
+| 16840 | <title>التحقق النهائي من جوفيلاب</title> |  | a shared part of the platform | `scripts/validation/src/dashboard.template.html` | | |
+| 16841 | <div><h1>التحقق النهائي من جوفيلاب</h1><p>{{headline}}</p></div> |  | a shared part of the platform | `scripts/validation/src/dashboard.template.html` | | |
 | 16842 | <button type="button" id="palette">فاتح أو داكن</button> |  | a shared part of the platform | `scripts/validation/src/dashboard.template.html` | | |
 | 16843 | 'accepted' => 'يجب قبول :attribute.', |  | a shared part of the platform | `resources/lang/sa/validation.php` | | |
 | 16844 | 'accepted_if' => 'يجب قبول :attribute عندما يكون :other هو :value.', |  | a shared part of the platform | `resources/lang/sa/validation.php` | | |

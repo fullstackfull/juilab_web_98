@@ -22,7 +22,7 @@ class TheShopWearsItsOwnBrandTest extends TestCase
         'cartsyria' => ['cartsyria', 'cart syria', 'كارت سوريا'],
         'daralarous' => ['daralarous', 'dar al arous', 'dar alarous', 'دار العروس'],
         'kwit' => ['pharmacykw', 'kwcosmetics', 'kuwait cosmetics'],
-        'juvilab' => ['juvelab', 'juvilab', 'جوفلاب'],
+        'juvilab' => ['juvelab', 'juvilab', 'جوفلاب', 'جوفيلاب'],
     ];
 
     /** The colours of the platform's first shop, by which its look is known at a glance. */

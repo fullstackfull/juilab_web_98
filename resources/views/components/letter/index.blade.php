@@ -14,9 +14,9 @@
     @include('email-templates.partials.style')
     <!--[if mso]><style>* { font-family: Tahoma, Arial, sans-serif !important; }</style><![endif]-->
 </head>
-<body class="lk-mail-page" bgcolor="#eee9f5" style="margin:0;padding:0;background-color:#eee9f5;-webkit-text-size-adjust:100%;">
+<body class="lk-mail-page" bgcolor="#eee9f2" style="margin:0;padding:0;background-color:#eee9f2;-webkit-text-size-adjust:100%;">
 @if ($glimpse)
-<div style="display:none;max-height:0;overflow:hidden;font-size:1px;line-height:1px;color:#eee9f5;mso-hide:all;">{{ $glimpse }}</div>
+<div style="display:none;max-height:0;overflow:hidden;font-size:1px;line-height:1px;color:#eee9f2;mso-hide:all;">{{ $glimpse }}</div>
 @endif
 <x-letter.frame :logo="$logo">{{ $slot }}</x-letter.frame>
 </body>

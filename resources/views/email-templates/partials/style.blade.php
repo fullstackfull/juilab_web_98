@@ -20,14 +20,14 @@
         .lk-mail-sum { font-size: 23px !important; }
     }
     @media (prefers-color-scheme: dark) {
-        .lk-mail-page { background-color: #18091f !important; }
-        .lk-mail-sheet, .lk-mail-notch { background-color: #35143d !important; }
-        .lk-mail-body, .lk-mail-text, .lk-mail-words, .lk-mail-words *, .lk-mail-heading, .lk-mail-goods, .lk-mail-goods-price, .lk-mail-line-says, .lk-mail-sum-name, .lk-mail-sum, .lk-mail-label { color: #eeebf0 !important; }
-        .lk-mail-quiet, .lk-mail-detail, .lk-mail-line-name, .lk-mail-way { color: #c0b6ca !important; }
-        .lk-mail-link, .lk-mail-words a { color: #e3c5f9 !important; }
-        .lk-mail-paper { background-color: #482454 !important; }
+        .lk-mail-page { background-color: #1a0b23 !important; }
+        .lk-mail-sheet, .lk-mail-notch { background-color: #321944 !important; }
+        .lk-mail-body, .lk-mail-text, .lk-mail-words, .lk-mail-words *, .lk-mail-heading, .lk-mail-goods, .lk-mail-goods-price, .lk-mail-line-says, .lk-mail-sum-name, .lk-mail-sum, .lk-mail-label { color: #f2ecf5 !important; }
+        .lk-mail-quiet, .lk-mail-detail, .lk-mail-line-name, .lk-mail-way { color: #c0b6c6 !important; }
+        .lk-mail-link, .lk-mail-words a { color: #d9cbe5 !important; }
+        .lk-mail-paper { background-color: #662d91 !important; }
         .lk-mail-torn { background-image: url('{{ dynamicAsset(path: 'public/assets/aura/mail/edge-night.png') }}') !important; }
-        .lk-mail-ruled { border-color: #6c5286 !important; }
-        .lk-mail-note { border-color: #573171 !important; }
+        .lk-mail-ruled { border-color: #6f5185 !important; }
+        .lk-mail-note { border-color: #662d91 !important; }
     }
 </style>

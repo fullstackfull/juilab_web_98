@@ -25,13 +25,13 @@ final class ExperiencePresets
                 'label' => 'aura_pure_ivory',
                 'hint' => 'quiet_ivory_surfaces_wide_margins_and_almost_no_glass',
                 'values' => [
-                    'light' => ['background' => '#F7F7FC', 'surface' => '#FFFFFF', 'surface_alt' => '#F7F7FA', 'border' => '#E2E0E8'],
+                    'light' => ['background' => '#F9F8FC', 'surface' => '#FFFFFF', 'surface_alt' => '#F5F3FA', 'border' => '#E7DEEC'],
                     'typography' => ['heading_weight' => '500', 'line_height' => 175],
                     'layout' => ['container_width' => 1200, 'section_spacing' => 104, 'section_spacing_mobile' => 56, 'grid_gap' => 28, 'image_ratio' => 'portrait'],
                     'shape' => ['shadow' => 8, 'gradient' => 0, 'radius_card' => 6, 'radius_button' => 6, 'radius_input' => 6],
                     'glass' => ['opacity' => 90, 'blur' => 8, 'reflection' => 20, 'border_opacity' => 35, 'shadow' => 10, 'radius' => 10, 'hero' => 'solid', 'max_live_layers' => 2],
                     'motion' => ['level' => 'subtle', 'easing' => 'standard'],
-                    'components' => ['header' => 'centered', 'hero' => 'editorial', 'product_card' => 'minimal', 'category' => 'pills', 'banner' => 'edge', 'footer' => 'light', 'button' => 'outline', 'badge' => 'soft', 'mobile_nav' => 'docked', 'gallery' => 'dots', 'loading' => 'pulse'],
+                    'components' => ['header' => 'centered', 'hero' => 'editorial', 'product_card' => 'minimal', 'category' => 'pills', 'banner' => 'edge', 'footer' => 'light', 'badge' => 'soft', 'mobile_nav' => 'docked', 'gallery' => 'dots', 'loading' => 'pulse'],
                 ],
             ],
             'forest' => [
@@ -52,8 +52,8 @@ final class ExperiencePresets
                 'hint' => 'sage_and_dusty_rose_with_rounder_shapes',
                 'values' => [
                     'light' => [
-                        'primary' => '#6A3E86', 'on_primary' => '#F8F9FC', 'accent' => '#DE9FD0', 'on_accent' => '#3B1C43', 'background' => '#F8F9FA', 'surface' => '#FFFDFB',
-                        'surface_alt' => '#F7E4F2', 'border' => '#E8D8E0', 'glass_tint' => '#FBEEF8',
+                        'primary' => '#662D91', 'on_primary' => '#FCFDFE', 'accent' => '#C0A8D2', 'on_accent' => '#371C4B', 'background' => '#F7F5F8', 'surface' => '#FDFCFE',
+                        'surface_alt' => '#EAE5ED', 'border' => '#DFDAE3', 'glass_tint' => '#F4F0F7',
                     ],
                     'layout' => ['container_width' => 1240, 'grid_gap' => 24, 'columns_mobile' => 2, 'image_ratio' => 'portrait'],
                     'shape' => ['radius_card' => 32, 'shadow' => 30],
@@ -65,7 +65,7 @@ final class ExperiencePresets
                 'label' => 'aura_celebration',
                 'hint' => 'champagne_light_for_ramadan_eid_national_and_shopping_days',
                 'values' => [
-                    'light' => ['background' => '#F8F7FA', 'surface_alt' => '#E4E4F0', 'border' => '#DECFEB', 'glass_tint' => '#F7F8FC'],
+                    'light' => ['background' => '#F7F5FA', 'surface_alt' => '#EAE2F1', 'border' => '#DAD1DF', 'glass_tint' => '#F7F6F9'],
                     'typography' => ['scale' => 104, 'heading_weight' => '800'],
                     'layout' => ['section_spacing' => 60, 'hero_height_mobile' => 60, 'columns_desktop' => 5],
                     'shape' => ['gradient' => 80, 'radius_card' => 20],
@@ -79,7 +79,7 @@ final class ExperiencePresets
                 'hint' => 'the_earlier_flat_storefront_white_pages_square_corners_and_no_glass',
                 'values' => [
                     'appearance' => ['allow_toggle' => false],
-                    'light' => ['background' => '#FFFFFF', 'surface' => '#FFFFFF', 'surface_alt' => '#F7F3FB', 'border' => '#E6E5E8', 'text' => '#302135', 'muted_text' => '#686173', 'glass_tint' => '#FFFFFF'],
+                    'light' => ['background' => '#FFFFFF', 'surface' => '#FFFFFF', 'surface_alt' => '#F6F6F6', 'border' => '#E6E5E7', 'text' => '#2F2139', 'muted_text' => '#6A6072', 'glass_tint' => '#FFFFFF'],
                     'typography' => ['line_height' => 160, 'heading_weight' => '700'],
                     'layout' => ['container_width' => 1200, 'section_spacing' => 40, 'section_spacing_mobile' => 24, 'grid_gap' => 16, 'columns_desktop' => 5, 'hero_height_mobile' => 40],
                     'shape' => ['radius_card' => 8, 'radius_button' => 6, 'radius_input' => 6, 'shadow' => 14, 'gradient' => 0],

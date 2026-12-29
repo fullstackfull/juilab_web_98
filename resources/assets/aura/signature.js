@@ -945,7 +945,7 @@
         for (let drop = 0; drop < 26; drop++) {
             const spark = document.createElement("span");
             spark.className = "lk-spark";
-            spark.style.cssText = `left:${Math.random() * 100}vw;animation-delay:${Math.random() * .8}s;--lk-drift:${Math.random() * 120 - 60}px;background:${["#CB9BE2", "#DE9FD0", "#D2CDE0"][drop % 3]}`;
+            spark.style.cssText = `left:${Math.random() * 100}vw;animation-delay:${Math.random() * .8}s;--lk-drift:${Math.random() * 120 - 60}px;background:${["#BCA3CF", "#C0A8D2", "#D4CDDA"][drop % 3]}`;
             spark.addEventListener("animationend", () => spark.remove());
             body.appendChild(spark);
         }

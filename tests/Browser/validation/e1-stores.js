@@ -7,7 +7,7 @@ const { Studio } = require('./studio');
 const inDays = (days) => new Date(Date.now() + days * 864e5).toISOString().slice(0, 16);
 /* What a shop has of its own. The words promise nothing: no price, no claim, no brand. */
 const SHOPS = {
-    SA: { name: 'التصميم المشترك', starter: 'beauty_house', slide: { title: 'كل ما تحبه في مكان واحد', title_en: 'Everything you love in one place' }, bar: ['أهلًا بك في جوفلاب', 'Welcome to AURA'],
+    SA: { name: 'التصميم المشترك', starter: 'beauty_house', slide: { title: 'كل ما تحبه في مكان واحد', title_en: 'Everything you love in one place' }, bar: ['أهلًا بك في جوفيلاب', 'Welcome to AURA'],
         add: [['ticker', 2, { style: 'light' }, [['message', { text: 'توصيل إلى باب بيتك', text_en: 'Delivered to your door' }], ['message', { text: 'اختر هديتك', text_en: 'Choose your gift' }]]]] },
     AE: { name: 'متجر الإمارات', starter: 'signature_glass', slide: { title: 'ضوء يليق بك', title_en: 'Light that suits you', image: 'fragrance' }, bar: ['أهلًا بك في متجر الإمارات', 'Welcome to the Emirates shop'], menu: true,
         add: [['countdown', 1, { title: 'عروض نهاية الأسبوع', title_en: 'Weekend offers', ends_on: inDays(6), link: '/offers', button_text: 'اكتشف العروض', button_text_en: 'See the offers', style: 'card' }]] },

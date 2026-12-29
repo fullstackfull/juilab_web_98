@@ -5,6 +5,6 @@
 @endphp
 <div dir="auto" {{ LetterLook::of(part: 'words', also: (string) $attributes->get('class')) }}>{!! strtr($written, [
     '<p>' => '<p style="margin:0 0 12px;">',
-    '<font color="#0000ff">' => '<font color="#6a3e86">',
-    '<a href' => '<a style="color:#6a3e86;font-weight:700;" href',
+    '<font color="#0000ff">' => '<font color="#662d91">',
+    '<a href' => '<a style="color:#662d91;font-weight:700;" href',
 ]) !!}</div>

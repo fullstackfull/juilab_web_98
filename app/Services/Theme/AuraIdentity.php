@@ -6,7 +6,7 @@ namespace App\Services\Theme;
 final class AuraIdentity
 {
     public const NAME = 'JuveLab';
-    public const NAME_IN_ARABIC = 'جوفلاب';
+    public const NAME_IN_ARABIC = 'جوفيلاب';
     public const SHORT_NAME = 'JuveLab';
 
     /** The letters of a page in Arabic. The files of the site are called after FILE, those of the printed documents after STATIC; ID is the word the studio and the documents know the family by, MEASURE what sets it to the measure the look was drawn in. */

@@ -4,7 +4,7 @@ from mathutils import Vector
 def rgb(h):
     h=h.lstrip('#'); c=[int(h[i:i+2],16)/255 for i in (0,2,4)]
     return tuple((x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4) for x in c)+(1,)
-FOREST,IVORY,CHAMPAGNE,SAGE,ROSE='#441C52','#F7F7FA','#CB9BE2','#D2CDE0','#DE9FD0'
+FOREST,IVORY,CHAMPAGNE,SAGE,ROSE='#662D91','#F5F3FA','#BCA3CF','#D4CDDA','#C0A8D2'
 def reset(w,h,samples=96):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     s=bpy.context.scene; s.render.engine='CYCLES'; s.cycles.device='CPU'; s.cycles.samples=samples
@@ -74,7 +74,7 @@ def dropper(glass,cap,liquid,loc,s=1,r=.3,h=.95):
     lathe('g',sc(out+inn),glass,loc,128)
     lathe('l',sc([(1e-4,.052),(r-.072,.052),(r-.037,.092),(r-.037,h*.62),(1e-4,h*.62)]),liquid,loc,96)
     lathe('cap',sc(rounded(.165,.3,.015,z=h+.09)),cap,loc,96)
-    rub=mat('rub','#eeebf2',.45); lathe('bulb',sc([(.11,h+.39),(.105,h+.5),(.1,h+.62),(.07,h+.7),(.03,h+.725),(1e-4,h+.73)]),rub,loc,64)
+    rub=mat('rub','#eee7f4',.45); lathe('bulb',sc([(.11,h+.39),(.105,h+.5),(.1,h+.62),(.07,h+.7),(.03,h+.725),(1e-4,h+.73)]),rub,loc,64)
 def perfume(glass,liquid,cap,loc,s=1,w=.75,h=.85,d=.32,rot=0):
     import mathutils
     x,y,z=loc

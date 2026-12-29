@@ -12740,7 +12740,7 @@ current head after each merge; it is reproducible, so it is not frozen.
 | `resources/lang/ae/new-messages.php` | `look_option_stage` | مسرح |
 | `resources/lang/ae/new-messages.php` | `look_option_editorial` | تحريري |
 | `resources/lang/ae/new-messages.php` | `look_option_immersive` | غامر |
-| `resources/lang/ae/new-messages.php` | `look_option_signature` | جوفلاب |
+| `resources/lang/ae/new-messages.php` | `look_option_signature` | جوفيلاب |
 | `resources/lang/ae/new-messages.php` | `look_option_framed` | بإطار |
 | `resources/lang/ae/new-messages.php` | `look_option_pills` | كبسولات |
 | `resources/lang/ae/new-messages.php` | `look_option_soft` | ناعم |
@@ -12770,7 +12770,7 @@ current head after each merge; it is reproducible, so it is not frozen.
 | `resources/lang/ae/new-messages.php` | `app_only` | التطبيق فقط |
 | `resources/lang/ae/new-messages.php` | `values_changed_here_reach_the_customer_app_and_leave_the_website_as_it_is` | ما تغيّره هنا يصل إلى تطبيق العميل فقط ولا يغيّر الموقع |
 | `resources/lang/ae/new-messages.php` | `where_the_change_applies` | أين يُطبَّق التغيير |
-| `resources/lang/ae/new-messages.php` | `signature` | جوفلاب سيجنتشر |
+| `resources/lang/ae/new-messages.php` | `signature` | جوفيلاب سيجنتشر |
 | `resources/lang/ae/new-messages.php` | `this_market_inherits_its_look_from_the_global_brand` | يرث هذا السوق مظهره من الهوية العامة. أي قيمة تغيّرها هنا تخص هذا السوق وحده. |
 | `resources/lang/ae/new-messages.php` | `palette` | لوحة الألوان |
 | `resources/lang/ae/new-messages.php` | `some_text_is_hard_to_read_publishing_waits_for_this` | بعض النصوص صعبة القراءة، ولن يتم النشر قبل إصلاحها |
@@ -12907,10 +12907,10 @@ current head after each merge; it is reproducible, so it is not frozen.
 | `resources/lang/ae/new-messages.php` | `look_option_support` | الدعم |
 | `resources/lang/ae/new-messages.php` | `look_option_gift` | هدية |
 | `resources/lang/ae/new-messages.php` | `look_option_secure` | دفع آمن |
-| `resources/lang/ae/new-messages.php` | `aura_signature_glass` | جوفلاب سيغنتشر غلاس |
-| `resources/lang/ae/new-messages.php` | `aura_soft_beauty` | جوفلاب النعومة |
-| `resources/lang/ae/new-messages.php` | `aura_celebration` | جوفلاب الاحتفال |
-| `resources/lang/ae/new-messages.php` | `aura_classic` | جوفلاب الكلاسيكي |
+| `resources/lang/ae/new-messages.php` | `aura_signature_glass` | جوفيلاب سيغنتشر غلاس |
+| `resources/lang/ae/new-messages.php` | `aura_soft_beauty` | جوفيلاب النعومة |
+| `resources/lang/ae/new-messages.php` | `aura_celebration` | جوفيلاب الاحتفال |
+| `resources/lang/ae/new-messages.php` | `aura_classic` | جوفيلاب الكلاسيكي |
 | `resources/lang/ae/new-messages.php` | `the_earlier_flat_storefront_white_pages_square_corners_and_no_glass` | المتجر بشكله السابق: صفحات بيضاء وزوايا أقل استدارة وبلا زجاج |
 | `resources/lang/ae/new-messages.php` | `look_group_preset` | المظهر الجاهز |
 | `resources/lang/ae/new-messages.php` | `choosing_a_preset_changes_this_draft_only` | الاختيار يغيّر هذه المسودة فقط |
@@ -16425,7 +16425,7 @@ current head after each merge; it is reproducible, so it is not frozen.
 | `resources/lang/ae/new-messages.php` | `two_parts_as_the_two_rings_of_the_name` | جزآن كحلقتي الاسم |
 | `resources/lang/ae/new-messages.php` | `what_happened_one_under_the_other` | ما حدث، واحدًا تحت الآخر |
 | `resources/lang/ae/new-messages.php` | `what_it_is_called_and_the_work_in_its_order` | ما اسمه، والعمل بترتيبه |
-| `resources/lang/ae/new-messages.php` | `what_aura_is_drawn_with` | بماذا تُرسم جوفلاب |
+| `resources/lang/ae/new-messages.php` | `what_aura_is_drawn_with` | بماذا تُرسم جوفيلاب |
 | `resources/lang/ae/new-messages.php` | `when_people_order_the_days_by_their_hours` | متى يطلب الناس، الأيام بساعاتها |
 | `resources/lang/ae/new-messages.php` | `writing` | الكتابة |
 | `resources/lang/ae/new-messages.php` | `light_and_powder` | الضوء والبودرة |
@@ -25937,14 +25937,14 @@ current head after each merge; it is reproducible, so it is not frozen.
 |---|---|---|
 | `resources/lang/ae/new-messages.php` | `look_option_ibm_plex_sans_arabic` | بلكس العربي |
 | `resources/lang/ae/new-messages.php` | `look_option_ibm_plex_sans` | بلكس |
-| `resources/lang/ae/new-messages.php` | `aura_pure_ivory` | جوفلاب الصفاء |
-| `resources/lang/ae/new-messages.php` | `aura_forest` | جوفلاب المساء |
+| `resources/lang/ae/new-messages.php` | `aura_pure_ivory` | جوفيلاب الصفاء |
+| `resources/lang/ae/new-messages.php` | `aura_forest` | جوفيلاب المساء |
 | `resources/lang/ae/new-messages.php` | `clear_illuminated_glass_over_warm_ivory_and_deep_green` | زجاج شفاف مضيء فوق ألوان المتجر الفاتحة والعميقة |
 | `resources/lang/ae/new-messages.php` | `quiet_ivory_surfaces_wide_margins_and_almost_no_glass` | أسطح فاتحة هادئة ومساحات واسعة وزجاج شبه معدوم |
 | `resources/lang/ae/new-messages.php` | `deep_green_scenes_with_ivory_type` | مشاهد عميقة اللون بنصوص فاتحة |
 | `resources/lang/ae/new-messages.php` | `sage_and_dusty_rose_with_rounder_shapes` | درجات ناعمة بأشكال أكثر استدارة |
 | `resources/lang/ae/new-messages.php` | `champagne_light_for_ramadan_eid_national_and_shopping_days` | إضاءة احتفالية لرمضان والعيد والأيام الوطنية ومواسم التسوق |
-| `resources/lang/ae/new-messages.php` | `aura_beauty_house` | دار الجمال من جوفلاب |
+| `resources/lang/ae/new-messages.php` | `aura_beauty_house` | دار الجمال من جوفيلاب |
 | `resources/lang/ae/new-messages.php` | `a_brand_or_a_provider_on_a_plate_of_ivory` | علامة أو مزوّد خدمة على لوح فاتح |
 | `resources/lang/ae/new-messages.php` | `every_ruler_is_a_measurement_green_is_well_sand_warns_rose_is_danger` | كل مسطرة قياس واحد، الأخضر سليم، والأصفر تنبيه، والأحمر خطر |
 
@@ -26128,7 +26128,7 @@ public const FAMILIES = ['ar' => ['arabic', 'العربية'], 'en' => ['english
 `app/Services/Theme/AuraIdentity.php`
 
 ```php
-public const NAME_IN_ARABIC = 'جوفلاب';
+public const NAME_IN_ARABIC = 'جوفيلاب';
 ```
 
 `app/Services/Theme/SectionDataResolver.php`
@@ -26339,7 +26339,7 @@ $best = ['product_slider', ['title' => ['ar' => 'الأكثر مبيعًا', 'en
 `app/Services/Theme/Starters/definitions/forest.php`
 
 ```php
-['slide', ['image' => ['picture' => 'wide-forest'], 'eyebrow' => ['ar' => 'جوفلاب المساء', 'en' => AuraIdentity::NAME . ' Evening'], 'title' => ['ar' => 'عمق الطبيعة في عنايتك', 'en' => 'The depth of nature in your care'], 'button_text' => ['ar' => 'ادخل عالمنا', 'en' => 'Step inside'], 'link' => ['to' => 'collection', 'of' => 'all'], 'align' => 'center', 'overlay' => 50]],
+['slide', ['image' => ['picture' => 'wide-forest'], 'eyebrow' => ['ar' => 'جوفيلاب المساء', 'en' => AuraIdentity::NAME . ' Evening'], 'title' => ['ar' => 'عمق الطبيعة في عنايتك', 'en' => 'The depth of nature in your care'], 'button_text' => ['ar' => 'ادخل عالمنا', 'en' => 'Step inside'], 'link' => ['to' => 'collection', 'of' => 'all'], 'align' => 'center', 'overlay' => 50]],
 ['product_slider', ['title' => ['ar' => 'الأكثر مبيعًا', 'en' => 'Best sellers'], 'source' => 'best_selling', 'style' => 'carousel', 'limit' => 10]],
 ['banner_strip', ['overlay' => 64, 'image' => ['picture' => 'wide-sand'], 'eyebrow' => ['ar' => 'العطور', 'en' => 'Fragrance'], 'title' => ['ar' => 'أثر يبقى بعدك', 'en' => 'A trace that stays'], 'link' => ['to' => 'category', 'of' => 'fragrance'], 'button_text' => ['ar' => 'اكتشف العطور', 'en' => 'Discover fragrance'], 'width' => 'full', 'height' => 460]],
 ['brand_slider', ['title' => ['ar' => 'علاماتنا', 'en' => 'Our brands'], 'style' => 'story', 'limit' => 10]],
@@ -26440,7 +26440,7 @@ $best = ['product_slider', ['title' => ['ar' => 'الأكثر مبيعًا', 'en
 ['interest', ['image' => ['picture' => 'tall-rose'], 'title' => ['ar' => 'إطلالة المساء', 'en' => 'An evening look'], 'link' => ['to' => 'category', 'of' => 'makeup']]],
 ['interest', ['image' => ['picture' => 'tall-sand'], 'title' => ['ar' => 'عطور تبقى في الذاكرة', 'en' => 'Fragrance to remember'], 'link' => ['to' => 'category', 'of' => 'fragrance']]],
 'title' => ['ar' => 'لافتة قصصية', 'en' => 'Editorial banner'],
-['split', ['image' => ['picture' => 'wide-ivory'], 'eyebrow' => ['ar' => 'من جوفلاب', 'en' => 'From ' . AuraIdentity::NAME], 'title' => ['ar' => 'خذ وقتك مع ما تحب', 'en' => 'Take your time with what you love'], 'body' => ['ar' => 'نجمع لك العناية والمكياج والعطور في مكان واحد، لتختار بهدوء ما يناسبك.', 'en' => 'Care, make-up and fragrance in one place, so you can choose what suits you calmly.'], 'button_text' => ['ar' => 'اقرأ قصتنا', 'en' => 'Read our story'], 'link' => ['to' => 'page', 'of' => 'our-story']]],
+['split', ['image' => ['picture' => 'wide-ivory'], 'eyebrow' => ['ar' => 'من جوفيلاب', 'en' => 'From ' . AuraIdentity::NAME], 'title' => ['ar' => 'خذ وقتك مع ما تحب', 'en' => 'Take your time with what you love'], 'body' => ['ar' => 'نجمع لك العناية والمكياج والعطور في مكان واحد، لتختار بهدوء ما يناسبك.', 'en' => 'Care, make-up and fragrance in one place, so you can choose what suits you calmly.'], 'button_text' => ['ar' => 'اقرأ قصتنا', 'en' => 'Read our story'], 'link' => ['to' => 'page', 'of' => 'our-story']]],
 'title' => ['ar' => 'خطوات العناية', 'en' => 'Steps of care'],
 'section' => ['routine', ['eyebrow' => ['ar' => 'دليل العناية', 'en' => 'Care guide'], 'title' => ['ar' => 'ثلاث خطوات كل مساء', 'en' => 'Three steps every evening'], 'style' => 'cards', 'columns' => 3], [
 ['step', ['title' => ['ar' => 'نظّف', 'en' => 'Cleanse'], 'body' => ['ar' => 'أزل المكياج وواقي الشمس بلطف.', 'en' => 'Take off make-up and sunscreen gently.']]],
@@ -31813,7 +31813,7 @@ const typed = form && /reset|clear|إعادة/i.test(called) && [...form.element
 private const MARKETS = ['SA' => 'السعودية', 'AE' => 'الإمارات', 'KW' => 'الكويت', 'QA' => 'قطر', 'BH' => 'البحرين', 'OM' => 'عُمان', 'EG' => 'مصر', 'SY' => 'سوريا'];
 Results::PASSED => ['ناجح', 'passed'], Results::FAILED => ['فاشل', 'failed'], Results::BLOCKED => ['ينتظر جهة خارجية', 'blocked'],
 Results::NOT_AUTHORIZED => ['غير مصرح به', 'unauthorised'], Results::NOT_APPLICABLE => ['لا ينطبق', 'inapplicable'], Results::NOT_TESTED => ['لم يُختبر', 'untested'],
-$text = "# التحقق النهائي من جوفلاب (Final validation)\n\n"
+$text = "# التحقق النهائي من جوفيلاب (Final validation)\n\n"
 . "هذه الصفحة مولّدة من ملفات النتائج بالأمر `php scripts/validation/dashboard.php`، ولا يُكتب فيها رقم باليد. النسخة المرئية: [`dashboard.html`](dashboard.html)، ونقطة الاستعادة: [`BASELINE.md`](BASELINE.md)، وطريقة إضافة نتيجة: [`RESULTS.md`](RESULTS.md).\n\n"
 ['مجموع الوظائف', $totals['all'], ''], ['قابلة للاختبار الآن', $totals['testable'], ''], ['اختُبرت', $totals['tested'], ''],
 ['ناجح', $totals[Results::PASSED], 'passed'], ['فاشل', $totals[Results::FAILED], 'failed'], ['لم يُختبر', $totals[Results::NOT_TESTED], 'untested'],
@@ -31853,8 +31853,8 @@ $part < $whole && $share > 99.9 => 'أقل من 100%',
 `scripts/validation/src/dashboard.template.html`
 
 ```php
-<title>التحقق النهائي من جوفلاب</title>
-<div><h1>التحقق النهائي من جوفلاب</h1><p>{{headline}}</p></div>
+<title>التحقق النهائي من جوفيلاب</title>
+<div><h1>التحقق النهائي من جوفيلاب</h1><p>{{headline}}</p></div>
 <button type="button" id="palette">فاتح أو داكن</button>
 ```
 

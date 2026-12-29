@@ -9,7 +9,7 @@ final class ExperienceContrast
 
     public const GRAPHICS = 3.0;
 
-    public const DARK_INK = '#281A2D';
+    public const DARK_INK = '#271A31';
 
     public const LIGHT_INK = '#FFFFFF';
 

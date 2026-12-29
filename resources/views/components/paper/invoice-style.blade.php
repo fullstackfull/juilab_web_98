@@ -13,39 +13,39 @@
     @page :first { header: _blank; }
     @page note { sheet-size: {{ $sheet }}; margin: 17mm 17mm 24mm; margin-header: 9mm; margin-footer: 9mm; header: _blank; footer: html_deed; }
     @endif
-    .deed, .deed td, .deed th, .deed div { font-family: {{ \App\Services\Theme\AuraIdentity::ARABIC_ID }}, '{{ \App\Services\Theme\AuraIdentity::ARABIC }}', sans-serif; color: #261B2A; line-height: 1.45; font-size: 9pt; }
+    .deed, .deed td, .deed th, .deed div { font-family: {{ \App\Services\Theme\AuraIdentity::ARABIC_ID }}, '{{ \App\Services\Theme\AuraIdentity::ARABIC }}', sans-serif; color: #251B2C; line-height: 1.45; font-size: 9pt; }
     .deed table { width: 100%; border-collapse: collapse; }
     .deed td, .deed th { padding: 0; text-align: {{ $start }}; vertical-align: top; font-weight: normal; border: 0; }
     .deed td.is-end, .deed th.is-end { text-align: {{ $end }}; }
     .deed td.is-middle, .deed th.is-middle { text-align: center; }
-    .deed .deed-quiet { color: #6C6474; }
+    .deed .deed-quiet { color: #6D6374; }
     .deed .deed-strong { font-weight: bold; }
 
     .deed .deed-mark { font-size: 17pt; font-weight: bold; line-height: 1.2; }
-    .deed .deed-title { font-size: 25pt; line-height: 1.1; color: #441C52; }
+    .deed .deed-title { font-size: 25pt; line-height: 1.1; color: #662D91; }
     .deed .deed-number { font-size: 11pt; font-weight: bold; }
     .deed .deed-value { font-size: 9.5pt; font-weight: bold; }
-    .deed .deed-sum { font-size: 14pt; font-weight: bold; color: #441C52; }
+    .deed .deed-sum { font-size: 14pt; font-weight: bold; color: #662D91; }
 
     .deed .deed-strip { margin-top: 9mm; }
-    .deed .deed-strip td { border-top: 0.35mm solid #261B2A; border-bottom: 0.15mm solid #A49FA8; padding: 3mm 0 2.6mm; }
+    .deed .deed-strip td { border-top: 0.35mm solid #251B2C; border-bottom: 0.15mm solid #A49FA7; padding: 3mm 0 2.6mm; }
 
     .deed .deed-parties { margin-top: 6.5mm; }
     .deed .deed-parties td { padding-{{ $end }}: 7mm; }
     .deed .deed-parties td.is-last { padding-{{ $end }}: 0; }
 
     .deed .deed-goods { margin-top: 8mm; }
-    .deed .deed-goods th { border-bottom: 0.35mm solid #261B2A; padding: 0 1.5mm 2mm; color: #6C6474; }
-    .deed .deed-goods td { border-bottom: 0.15mm solid #CFCCD2; padding: 2.7mm 1.5mm 2.5mm; }
+    .deed .deed-goods th { border-bottom: 0.35mm solid #251B2C; padding: 0 1.5mm 2mm; color: #6D6374; }
+    .deed .deed-goods td { border-bottom: 0.15mm solid #CFCDD1; padding: 2.7mm 1.5mm 2.5mm; }
     .deed .deed-goods tr { page-break-inside: avoid; }
 
     .deed .deed-close { margin-top: 5mm; page-break-inside: avoid; }
     .deed .deed-sums td { padding: 1.05mm 1.5mm; vertical-align: middle; }
-    .deed .deed-sums .deed-total td { border-top: 0.35mm solid #261B2A; border-bottom: 0.35mm solid #261B2A; padding-top: 2.8mm; padding-bottom: 2.4mm; font-weight: bold; }
+    .deed .deed-sums .deed-total td { border-top: 0.35mm solid #251B2C; border-bottom: 0.35mm solid #251B2C; padding-top: 2.8mm; padding-bottom: 2.4mm; font-weight: bold; }
     .deed .deed-stamp { margin-top: 7mm; }
-    .deed .deed-stamp td { border: 0.2mm dashed #A49FA8; height: 25mm; padding: 2mm 3mm; color: #6C6474; }
+    .deed .deed-stamp td { border: 0.2mm dashed #A49FA7; height: 25mm; padding: 2mm 3mm; color: #6D6374; }
 
-    .deed .deed-thanks { margin-top: 5mm; border-top: 0.15mm solid #A49FA8; padding-top: 2.5mm; page-break-inside: avoid; }
-    .deed-again { font-family: {{ \App\Services\Theme\AuraIdentity::ARABIC_ID }}; font-size: 8pt; color: #6C6474; border-bottom: 0.15mm solid #A49FA8; padding-bottom: 1.5mm; }
+    .deed .deed-thanks { margin-top: 5mm; border-top: 0.15mm solid #A49FA7; padding-top: 2.5mm; page-break-inside: avoid; }
+    .deed-again { font-family: {{ \App\Services\Theme\AuraIdentity::ARABIC_ID }}; font-size: 8pt; color: #6D6374; border-bottom: 0.15mm solid #A49FA7; padding-bottom: 1.5mm; }
 </style>
 @endonce

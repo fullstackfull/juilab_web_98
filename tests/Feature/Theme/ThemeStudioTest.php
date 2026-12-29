@@ -271,7 +271,7 @@ class ThemeStudioTest extends TestCase
 
     public function test_text_nobody_can_read_stops_publishing_and_the_studio_says_so_first(): void
     {
-        $this->saveLook('SA', ['light' => ['text' => '#F8F4FB']])->assertOk()->assertJsonPath('look.contrast.0.mode', 'light');
+        $this->saveLook('SA', ['light' => ['text' => '#F7F4FA']])->assertOk()->assertJsonPath('look.contrast.0.mode', 'light');
 
         $this->assertFalse(app(PublishValidator::class)->passes($this->drafts['SA']->fresh()));
 

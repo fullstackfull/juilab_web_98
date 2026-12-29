@@ -35,7 +35,7 @@ trait DressesTheWorldOfTheCustomerApp
         $version->update(['settings' => ['experience' => ['engine' => 'signature', 'preset' => $preset, 'motion' => ['celebration' => true]]]]);
 
         $slide = static fn (string $picture, string $title, string $subtitle): array => [
-            'image' => "/storage/banner/{$picture}.png", 'eyebrow' => 'جوفلاب', 'title' => $title, 'subtitle' => $subtitle, 'link' => '/products', 'button_text' => 'تسوّق الآن',
+            'image' => "/storage/banner/{$picture}.png", 'eyebrow' => 'جوفيلاب', 'title' => $title, 'subtitle' => $subtitle, 'link' => '/products', 'button_text' => 'تسوّق الآن',
         ];
         $this->giveSection(version: $version, type: 'hero_banner', settings: ['height' => 560], blocks: ['slide' => [
             $slide('one', 'جمال منتقى... عناية أرقى.', 'مختارات من العناية والجمال، في مكان واحد.'),

@@ -78,13 +78,13 @@ class OrderLegalEntitySnapshotTest extends TestCase
 
     public function test_the_snapshot_keeps_non_ascii_text_as_it_was_written(): void
     {
-        $this->registerEntity('KW', ['legal_name' => 'شركة جوفلاب للتجارة', 'trade_name' => null]);
+        $this->registerEntity('KW', ['legal_name' => 'شركة جوفيلاب للتجارة', 'trade_name' => null]);
         $this->orderOf(self::ORDER, 'KW');
 
         $this->record();
 
-        $this->assertSame('شركة جوفلاب للتجارة', $this->stamp()['entity_snapshot']['legal_name']);
-        $this->assertStringContainsString('شركة جوفلاب للتجارة', (string) DB::table('orders')->where('id', self::ORDER)->value('entity_snapshot'), 'stored as written, not as \\u escapes');
+        $this->assertSame('شركة جوفيلاب للتجارة', $this->stamp()['entity_snapshot']['legal_name']);
+        $this->assertStringContainsString('شركة جوفيلاب للتجارة', (string) DB::table('orders')->where('id', self::ORDER)->value('entity_snapshot'), 'stored as written, not as \\u escapes');
     }
 
     public function test_a_record_is_written_once_and_a_later_change_of_the_company_never_rewrites_it(): void

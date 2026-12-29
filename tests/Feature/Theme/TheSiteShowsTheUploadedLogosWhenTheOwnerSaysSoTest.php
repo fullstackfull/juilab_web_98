@@ -94,7 +94,7 @@ final class TheSiteShowsTheUploadedLogosWhenTheOwnerSaysSoTest extends TestCase
     #[DataProvider('waysToSaveThePage')]
     public function test_the_page_of_the_marks_saves_what_the_switch_says(array $sent, string $kept): void
     {
-        $request = WebsiteSetupRequest::create('/admin/business-settings/website-setup', 'POST', ['primary' => '#662d91', 'secondary' => '#c388d9', 'panel-sidebar' => '#662d91', 'primary_light' => '#d2cde0'] + $sent);
+        $request = WebsiteSetupRequest::create('/admin/business-settings/website-setup', 'POST', ['primary' => '#662d91', 'secondary' => '#b296c8', 'panel-sidebar' => '#662d91', 'primary_light' => '#d4cdda'] + $sent);
 
         $this->app->make(WebsiteSetupController::class)->updateWebsiteSetup($request);
 

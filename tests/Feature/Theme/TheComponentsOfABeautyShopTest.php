@@ -101,7 +101,7 @@ class TheComponentsOfABeautyShopTest extends TestCase
         $row = $this->drawn('content_columns', ['title' => 'Campaigns', 'arrangement' => 'rail'], $cards);
 
         preg_match_all('/--lk-panel:([^;]+);--lk-ink:([^"]+)"/', $row, $colours, PREG_SET_ORDER);
-        $this->assertSame([['#F3D9DC', '#281A2D'], ['#662D91', '#FFFFFF'], ['#fff', '#281A2D'], ['pink', '#281A2D']], array_map(static fn (array $found): array => [$found[1], $found[2]], $colours));
+        $this->assertSame([['#F3D9DC', '#271A31'], ['#662D91', '#FFFFFF'], ['#fff', '#271A31'], ['pink', '#271A31']], array_map(static fn (array $found): array => [$found[1], $found[2]], $colours));
         $this->assertSame(6, substr_count($row, 'class="lk-column '));
         $this->assertStringNotContainsString('position:fixed', $row);
         $this->assertMatchesRegularExpression('/data-ml-rail="(ml-cards-[^"]+)".+class="lk-columns lk-items is-plain is-rail[^>]+id="\1" tabindex="0"/s', $row, 'the arrows move this row, and the keyboard reaches it');
