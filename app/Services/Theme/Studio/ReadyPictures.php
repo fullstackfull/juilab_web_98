@@ -24,27 +24,27 @@ final class ReadyPictures
     ];
 
     private const SCENES = [
-        'skincare' => ['tone' => 'light', 'component' => 'hero_banner', 'ar' => 'عبوات عناية بالبشرة على قاعدة حجرية بين أوراق الشجر', 'en' => 'Skin care bottles on a stone base among leaves'],
-        'makeup' => ['tone' => 'light', 'component' => 'hero_banner', 'ar' => 'أقلام حمرة وعلب بودرة على خلفية ناعمة', 'en' => 'Lipsticks and powder compacts on a soft ground'],
-        'fragrance' => ['tone' => 'dark', 'component' => 'hero_banner', 'ar' => 'زجاجتا عطر على قواعد داكنة', 'en' => 'Two perfume bottles on dark stands'],
-        'haircare' => ['tone' => 'light', 'component' => 'editorial_collection', 'ar' => 'عبوات عناية بالشعر أمام جدار هادئ اللون', 'en' => 'Hair care bottles before a quiet wall'],
-        'personal' => ['tone' => 'light', 'component' => 'promotional_banner', 'ar' => 'مناشف بيضاء وصابون وعبوات عناية بالجسم', 'en' => 'White towels, soap and body care bottles'],
-        'wellness' => ['tone' => 'light', 'component' => 'promotional_banner', 'ar' => 'شمعة مضاءة وأحجار ملساء وزجاجة داكنة', 'en' => 'A lit candle, smooth stones and a dark bottle'],
-        'premium' => ['tone' => 'dark', 'component' => 'editorial_collection', 'ar' => 'كريم وسيروم على رخام أمام قوس مضيء', 'en' => 'Cream and serum on marble before a lit arch'],
-        'gifts' => ['tone' => 'light', 'component' => 'banner_mosaic', 'ar' => 'علب هدايا بشرائط وزجاجة عطر', 'en' => 'Gift boxes with ribbons and a perfume bottle'],
-        'season' => ['tone' => 'dark', 'component' => 'campaign_takeover', 'ar' => 'فانوسان وزجاجة عطر في إضاءة مسائية', 'en' => 'Two lanterns and a perfume bottle in evening light'],
-        'routine' => ['tone' => 'light', 'component' => 'routine', 'ar' => 'أربع عبوات عناية على قواعد متدرجة', 'en' => 'Four care bottles on rising stands'],
-        'sun' => ['tone' => 'light', 'component' => 'split_banner', 'ar' => 'عبوتا عناية صيفية بين أوراق الشجر', 'en' => 'Two summer care bottles among leaves'],
-        'men' => ['tone' => 'dark', 'component' => 'promotional_banner', 'ar' => 'مجموعة عناية رجالية بعبوات داكنة', 'en' => 'A care set for men in dark bottles'],
-        'brushes' => ['tone' => 'light', 'component' => 'split_banner', 'ar' => 'فرش مكياج في كوب وأقلام حمرة', 'en' => 'Make-up brushes in a cup beside lipsticks'],
-        'glasswall' => ['tone' => 'light', 'component' => 'banner_strip', 'cuts' => ['desktop', 'phone'], 'ar' => 'ألواح زجاجية متداخلة وكرات ملونة', 'en' => 'Overlapping glass panes and coloured spheres'],
-        'silk' => ['tone' => 'light', 'component' => 'banner_strip', 'cuts' => ['desktop', 'phone'], 'ar' => 'طيات قماش فاتحة', 'en' => 'Folds of light cloth'],
-        'silk_forest' => ['tone' => 'dark', 'component' => 'banner_strip', 'cuts' => ['desktop', 'phone'], 'ar' => 'طيات قماش داكنة', 'en' => 'Folds of dark cloth'],
-        'silk_rose' => ['tone' => 'light', 'component' => 'banner_strip', 'cuts' => ['desktop', 'phone'], 'ar' => 'طيات قماش ملوّنة', 'en' => 'Folds of coloured cloth'],
-        'silk_sage' => ['tone' => 'light', 'component' => 'banner_strip', 'cuts' => ['desktop', 'phone'], 'ar' => 'طيات قماش هادئة اللون', 'en' => 'Folds of quiet cloth'],
+        'skincare' => ['tone' => 'light', 'component' => 'hero_banner', 'ar' => 'عبوات عناية بالبشرة على قاعدة حجرية بين أوراق الشجر', 'en' => 'Skin care bottles on a stone base among leaves', 'fr' => 'Flacons de soin sur un socle de pierre parmi des feuilles', 'it' => 'Flaconi per la pelle su una base di pietra tra le foglie'],
+        'makeup' => ['tone' => 'light', 'component' => 'hero_banner', 'ar' => 'أقلام حمرة وعلب بودرة على خلفية ناعمة', 'en' => 'Lipsticks and powder compacts on a soft ground', 'fr' => 'Rouges à lèvres et poudriers sur un fond doux', 'it' => 'Rossetti e ciprie su uno sfondo tenue'],
+        'fragrance' => ['tone' => 'dark', 'component' => 'hero_banner', 'ar' => 'زجاجتا عطر على قواعد داكنة', 'en' => 'Two perfume bottles on dark stands', 'fr' => 'Deux flacons de parfum sur des socles sombres', 'it' => 'Due flaconi di profumo su basi scure'],
+        'haircare' => ['tone' => 'light', 'component' => 'editorial_collection', 'ar' => 'عبوات عناية بالشعر أمام جدار هادئ اللون', 'en' => 'Hair care bottles before a quiet wall', 'fr' => 'Flacons pour les cheveux devant un mur aux tons calmes', 'it' => 'Flaconi per capelli davanti a una parete dai toni calmi'],
+        'personal' => ['tone' => 'light', 'component' => 'promotional_banner', 'ar' => 'مناشف بيضاء وصابون وعبوات عناية بالجسم', 'en' => 'White towels, soap and body care bottles', 'fr' => 'Serviettes blanches, savon et flacons de soin du corps', 'it' => 'Asciugamani bianchi, sapone e flaconi per il corpo'],
+        'wellness' => ['tone' => 'light', 'component' => 'promotional_banner', 'ar' => 'شمعة مضاءة وأحجار ملساء وزجاجة داكنة', 'en' => 'A lit candle, smooth stones and a dark bottle', 'fr' => 'Une bougie allumée, des pierres lisses et un flacon sombre', 'it' => 'Una candela accesa, pietre levigate e un flacone scuro'],
+        'premium' => ['tone' => 'dark', 'component' => 'editorial_collection', 'ar' => 'كريم وسيروم على رخام أمام قوس مضيء', 'en' => 'Cream and serum on marble before a lit arch', 'fr' => 'Crème et sérum sur du marbre devant une arche éclairée', 'it' => 'Crema e siero su marmo davanti a un arco illuminato'],
+        'gifts' => ['tone' => 'light', 'component' => 'banner_mosaic', 'ar' => 'علب هدايا بشرائط وزجاجة عطر', 'en' => 'Gift boxes with ribbons and a perfume bottle', 'fr' => 'Boîtes cadeaux à rubans et un flacon de parfum', 'it' => 'Scatole regalo con nastri e un flacone di profumo'],
+        'season' => ['tone' => 'dark', 'component' => 'campaign_takeover', 'ar' => 'فانوسان وزجاجة عطر في إضاءة مسائية', 'en' => 'Two lanterns and a perfume bottle in evening light', 'fr' => 'Deux lanternes et un flacon de parfum dans la lumière du soir', 'it' => 'Due lanterne e un flacone di profumo nella luce della sera'],
+        'routine' => ['tone' => 'light', 'component' => 'routine', 'ar' => 'أربع عبوات عناية على قواعد متدرجة', 'en' => 'Four care bottles on rising stands', 'fr' => 'Quatre flacons de soin sur des socles de hauteur croissante', 'it' => 'Quattro flaconi su basi di altezza crescente'],
+        'sun' => ['tone' => 'light', 'component' => 'split_banner', 'ar' => 'عبوتا عناية صيفية بين أوراق الشجر', 'en' => 'Two summer care bottles among leaves', 'fr' => 'Deux flacons de soin d’été parmi des feuilles', 'it' => 'Due flaconi per l’estate tra le foglie'],
+        'men' => ['tone' => 'dark', 'component' => 'promotional_banner', 'ar' => 'مجموعة عناية رجالية بعبوات داكنة', 'en' => 'A care set for men in dark bottles', 'fr' => 'Un ensemble de soin pour homme en flacons sombres', 'it' => 'Un set di cura per uomo in flaconi scuri'],
+        'brushes' => ['tone' => 'light', 'component' => 'split_banner', 'ar' => 'فرش مكياج في كوب وأقلام حمرة', 'en' => 'Make-up brushes in a cup beside lipsticks', 'fr' => 'Pinceaux de maquillage dans un pot à côté de rouges à lèvres', 'it' => 'Pennelli da trucco in un bicchiere accanto a rossetti'],
+        'glasswall' => ['tone' => 'light', 'component' => 'banner_strip', 'cuts' => ['desktop', 'phone'], 'ar' => 'ألواح زجاجية متداخلة وكرات ملونة', 'en' => 'Overlapping glass panes and coloured spheres', 'fr' => 'Panneaux de verre superposés et sphères colorées', 'it' => 'Lastre di vetro sovrapposte e sfere colorate'],
+        'silk' => ['tone' => 'light', 'component' => 'banner_strip', 'cuts' => ['desktop', 'phone'], 'ar' => 'طيات قماش فاتحة', 'en' => 'Folds of light cloth', 'fr' => 'Plis d’une étoffe claire', 'it' => 'Pieghe di un tessuto chiaro'],
+        'silk_forest' => ['tone' => 'dark', 'component' => 'banner_strip', 'cuts' => ['desktop', 'phone'], 'ar' => 'طيات قماش داكنة', 'en' => 'Folds of dark cloth', 'fr' => 'Plis d’une étoffe sombre', 'it' => 'Pieghe di un tessuto scuro'],
+        'silk_rose' => ['tone' => 'light', 'component' => 'banner_strip', 'cuts' => ['desktop', 'phone'], 'ar' => 'طيات قماش ملوّنة', 'en' => 'Folds of coloured cloth', 'fr' => 'Plis d’une étoffe colorée', 'it' => 'Pieghe di un tessuto colorato'],
+        'silk_sage' => ['tone' => 'light', 'component' => 'banner_strip', 'cuts' => ['desktop', 'phone'], 'ar' => 'طيات قماش هادئة اللون', 'en' => 'Folds of quiet cloth', 'fr' => 'Plis d’une étoffe aux tons calmes', 'it' => 'Pieghe di un tessuto dai toni calmi'],
     ];
 
-    /** @return array<string, array{tone: string, component: string, cuts: array<int, string>, ar: string, en: string}> */
+    /** @return array<string, array{tone: string, component: string, cuts: array<int, string>, ar: string, en: string, fr: string, it: string}> */
     public static function scenes(): array
     {
         return array_map(static fn (array $scene): array => $scene + ['cuts' => array_keys(self::CUTS)], self::SCENES);

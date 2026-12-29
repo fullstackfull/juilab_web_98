@@ -22,7 +22,7 @@ final class StarterDefinitions
         return self::read("definitions/{$starter}") + ['look' => $starter, 'screens' => []];
     }
 
-    /** @return array{title: array{ar: string, en: string}, sections: array<int, array<mixed>>, wears: array<string, array<string, mixed>>} */
+    /** @return array{title: array<string, string>, sections: array<int, array<mixed>>, wears: array<string, array<string, mixed>>} */
     public static function pageOf(string $starter, string $slug): array
     {
         $written = self::theme($starter)['pages'][$slug];
@@ -30,13 +30,13 @@ final class StarterDefinitions
         return isset($written['sections']) ? $written + ['wears' => []] : self::page($slug) + ['wears' => $written];
     }
 
-    /** @return array{title: array{ar: string, en: string}, sections: array<int, array<mixed>>} */
+    /** @return array{title: array<string, string>, sections: array<int, array<mixed>>} */
     public static function page(string $slug): array
     {
         return self::read("pages/{$slug}");
     }
 
-    /** @return array<string, array{title: array{ar: string, en: string}, section: array<mixed>}> */
+    /** @return array<string, array{title: array<string, string>, section: array<mixed>}> */
     public static function parts(): array
     {
         return self::read('parts');

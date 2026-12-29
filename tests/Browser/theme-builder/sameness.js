@@ -12,7 +12,7 @@ const { BASE, OUT, picturesAreIn, signIn } = require('./lib');
 
 const [, , task, one, two] = process.argv;
 const HOME = path.join(OUT, 'sameness');
-const PAGES = (process.env.SAMENESS_PAGES || '/ /products /categories /brands /vendors /shop-cart /contacts /p/skin-care /p/make-up /p/hair-care /p/perfumes /p/body-care /p/well-being /p/brands-a-z /p/brand-of-the-month /p/collections /p/season /p/gifts /p/offers /p/skin-care-guide /p/our-story /p/help').split(' ');
+const PAGES = (process.env.SAMENESS_PAGES || '/ /products /categories /brands /vendors /shop-cart /contacts /p/skin-care /p/sun-care /p/hair-care /p/body-care /p/sensitive-skin /p/evening-care /p/men-care /p/range /p/collections /p/season /p/gifts /p/offers /p/skin-care-guide /p/our-story /p/help').split(' ');
 const WAYS = [
     { name: 'desktop', viewport: { width: 1440, height: 900 } },
     { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },

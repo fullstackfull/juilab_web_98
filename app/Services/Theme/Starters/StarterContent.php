@@ -23,12 +23,12 @@ final class StarterContent
 {
     /** What a category of this kind is called, in the languages shops name theirs in. */
     private const KINDS = [
-        'skin' => ['بشرة', 'skin'],
-        'hair' => ['شعر', 'hair'],
-        'makeup' => ['مكياج', 'ميكب', 'ميك اب', 'makeup', 'make-up', 'make up', 'cosmetic'],
-        'fragrance' => ['عطور', 'عطر', 'perfume', 'fragrance'],
-        'wellness' => ['العافية', 'الصحة', 'مكملات', 'wellness', 'wellbeing', 'supplement', 'vitamin'],
-        'body' => ['العناية الشخصية', 'الجسم', 'استحمام', 'personal care', 'body', 'bath'],
+        'skin' => ['بشرة', 'skin', 'peau', 'visage', 'pelle', 'viso'],
+        'hair' => ['شعر', 'hair', 'cheveux', 'capelli'],
+        'makeup' => ['مكياج', 'ميكب', 'ميك اب', 'makeup', 'make-up', 'make up', 'cosmetic', 'maquillage', 'trucco'],
+        'fragrance' => ['عطور', 'عطر', 'perfume', 'fragrance', 'parfum', 'profum'],
+        'wellness' => ['العافية', 'الصحة', 'مكملات', 'wellness', 'wellbeing', 'supplement', 'vitamin', 'bien-être', 'benessere', 'complément', 'integrator'],
+        'body' => ['العناية الشخصية', 'الجسم', 'استحمام', 'personal care', 'body', 'bath', 'corps', 'corpo', 'bagno'],
     ];
 
     /** A section that stands on one of these is left out where the shop has nothing for it, and so is one with a card that does. */
@@ -86,16 +86,20 @@ final class StarterContent
         return in_array(null, array_intersect_key($settings, array_flip(self::STANDS_ON)), true);
     }
 
-    /** @param  array{ar: string, en: string}  $words */
+    /** @param  array<string, string>  $words */
     public function inTheShopsLanguage(array $words): string
     {
         return $this->said(words: $words, locale: LocalisedSettings::defaultLocale());
     }
 
-    /** @param  array{ar: string, en: string}  $words */
+    /**
+     * The words in this language, and in English where they are not written in it.
+     *
+     * @param  array<string, string>  $words  by language: `en` and `ar` always, others where the shop speaks them
+     */
     public function said(array $words, string $locale): string
     {
-        return $words[self::isArabic($locale) ? 'ar' : 'en'];
+        return $words[LanguageOfAFolder::of($locale)] ?? $words['en'];
     }
 
     public static function isArabic(string $locale): bool

@@ -1,13 +1,14 @@
 <?php
 
+use App\Services\Theme\AuraIdentity;
+
 return [
     'home' => [
         '@first_screen' => [],
-        ['category_grid', ['title' => ['ar' => 'تسوّق حسب القسم', 'en' => 'Shop by category'], 'style' => 'tiles', 'limit' => 8, 'columns' => 4]],
-        ['product_slider', ['eyebrow' => ['ar' => 'يختارها زبائننا', 'en' => 'Chosen by our customers'], 'title' => ['ar' => 'الأكثر مبيعًا', 'en' => 'Best sellers'], 'source' => 'best_selling', 'style' => 'rail', 'limit' => 10]],
-        ['brand_slider', ['title' => ['ar' => 'علامات مختارة', 'en' => 'Featured brands'], 'style' => 'grid', 'limit' => 12]],
+        ['category_grid', ['title' => ['fr' => 'Parcourir par catégorie', 'it' => 'Scegli per categoria', 'en' => 'Shop by category', 'ar' => 'تسوّق حسب القسم'], 'style' => 'tiles', 'limit' => 8, 'columns' => 4]],
+        ['product_slider', ['eyebrow' => ['fr' => 'La gamme ' . AuraIdentity::NAME, 'it' => 'La gamma ' . AuraIdentity::NAME, 'en' => 'The ' . AuraIdentity::NAME . ' range', 'ar' => 'تشكيلة جوفيلاب'], 'title' => ['fr' => 'Meilleures ventes', 'it' => 'I più venduti', 'en' => 'Best sellers', 'ar' => 'الأكثر مبيعًا'], 'source' => 'best_selling', 'style' => 'rail', 'limit' => 10]],
         ['flash_deal', ['style' => 'banner']],
-        ['product_slider', ['title' => ['ar' => 'وصل حديثًا', 'en' => 'New arrivals'], 'source' => 'new_arrival', 'style' => 'grid', 'limit' => 8, 'columns' => 4]],
+        ['product_slider', ['title' => ['fr' => 'Nouveautés', 'it' => 'Nuovi arrivi', 'en' => 'New arrivals', 'ar' => 'وصل حديثًا'], 'source' => 'new_arrival', 'style' => 'grid', 'limit' => 8, 'columns' => 4]],
         '@collections' => ['section_motion' => 'rise'],
         ['category_showcase', ['category_id' => ['category' => 'skin'], 'style' => 'rail']],
         ['category_showcase', ['category_id' => ['category' => 'hair'], 'style' => 'rail', 'banner' => false]],
@@ -15,7 +16,7 @@ return [
         ['category_showcase', ['category_id' => ['category' => 'makeup'], 'style' => 'rail']],
         ['category_showcase', ['category_id' => ['category' => 'fragrance'], 'style' => 'rail', 'banner' => false]],
         ['category_showcase', ['category_id' => ['category' => 'body'], 'style' => 'grid', 'limit' => 4, 'columns' => 4, 'banner' => false]],
-        ['coupon_strip', ['title' => ['ar' => 'قسائم سارية', 'en' => 'Coupons running now'], 'style' => 'tickets']],
+        ['coupon_strip', ['title' => ['fr' => 'Coupons en cours', 'it' => 'Coupon attivi', 'en' => 'Coupons running now', 'ar' => 'قسائم سارية'], 'style' => 'tickets']],
         '@trust' => ['section_glass' => 'glass'],
         '@newsletter' => [],
     ],

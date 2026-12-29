@@ -6,16 +6,15 @@ use App\Services\Theme\AuraIdentity;
 return [
     'home' => [
         ['hero_banner', ['hero_style' => 'immersive', 'height' => 720, 'height_mobile' => 600, 'width' => 'full', 'padding_top' => 0], [
-            ['slide', ['image' => ['picture' => 'wide-forest'], 'eyebrow' => ['ar' => 'جوفلاب المساء', 'en' => AuraIdentity::NAME . ' Evening'], 'title' => ['ar' => 'عمق الطبيعة في عنايتك', 'en' => 'The depth of nature in your care'], 'button_text' => ['ar' => 'ادخل عالمنا', 'en' => 'Step inside'], 'link' => ['to' => 'collection', 'of' => 'all'], 'align' => 'center', 'overlay' => 50]],
+            ['slide', ['image' => ['picture' => 'wide-forest'], 'eyebrow' => ['fr' => AuraIdentity::NAME . ', le soir', 'it' => AuraIdentity::NAME . ', la sera', 'en' => AuraIdentity::NAME . ' Evening', 'ar' => 'جوفيلاب المساء'], 'title' => ['fr' => 'Le soin de fin de journée', 'it' => 'La cura di fine giornata', 'en' => 'Care at the end of the day', 'ar' => 'عناية في آخر اليوم'], 'button_text' => ['fr' => 'Voir la gamme', 'it' => 'Vedi la gamma', 'en' => 'See the range', 'ar' => 'تصفّح التشكيلة'], 'link' => ['to' => 'collection', 'of' => 'all'], 'align' => 'center', 'overlay' => 60]],
         ]],
-        ['product_slider', ['title' => ['ar' => 'الأكثر مبيعًا', 'en' => 'Best sellers'], 'source' => 'best_selling', 'style' => 'carousel', 'limit' => 10]],
-        ['banner_strip', ['overlay' => 64, 'image' => ['picture' => 'wide-sand'], 'eyebrow' => ['ar' => 'العطور', 'en' => 'Fragrance'], 'title' => ['ar' => 'أثر يبقى بعدك', 'en' => 'A trace that stays'], 'link' => ['to' => 'category', 'of' => 'fragrance'], 'button_text' => ['ar' => 'اكتشف العطور', 'en' => 'Discover fragrance'], 'width' => 'full', 'height' => 460]],
-        ['category_showcase', ['category_id' => ['category' => 'fragrance'], 'style' => 'rail', 'banner' => false]],
-        ['category_grid', ['title' => ['ar' => 'الأقسام', 'en' => 'Categories'], 'style' => 'circles', 'limit' => 8, 'columns' => 8]],
+        ['product_slider', ['title' => ['fr' => 'Meilleures ventes', 'it' => 'I più venduti', 'en' => 'Best sellers', 'ar' => 'الأكثر مبيعًا'], 'source' => 'best_selling', 'style' => 'carousel', 'limit' => 10]],
+        ['banner_strip', ['overlay' => 64, 'image' => ['picture' => 'wide-sand'], 'eyebrow' => ['fr' => 'Soins du corps', 'it' => 'Cura del corpo', 'en' => 'Body care', 'ar' => 'العناية بالجسم'], 'title' => ['fr' => 'La même attention, pour tout le corps', 'it' => 'La stessa cura, per tutto il corpo', 'en' => 'The same care, for the whole body', 'ar' => 'العناية نفسها للجسم كله'], 'link' => ['to' => 'category', 'of' => 'body'], 'button_text' => ['fr' => 'Découvrir les soins du corps', 'it' => 'Scopri la cura del corpo', 'en' => 'Discover body care', 'ar' => 'اكتشف العناية بالجسم'], 'width' => 'full', 'height' => 460]],
+        ['category_showcase', ['category_id' => ['category' => 'body'], 'style' => 'rail', 'banner' => false]],
+        ['category_grid', ['title' => ['fr' => 'Catégories', 'it' => 'Categorie', 'en' => 'Categories', 'ar' => 'الأقسام'], 'style' => 'circles', 'limit' => 8, 'columns' => 8]],
         '@collections' => ['height' => 380, 'columns' => 3, 'section_motion' => 'wipe'],
         ['featured_deal', ['style' => 'rail']],
         ['category_showcase', ['category_id' => ['category' => 'skin'], 'style' => 'grid', 'limit' => 8, 'columns' => 4]],
-        ['brand_slider', ['title' => ['ar' => 'علاماتنا', 'en' => 'Our brands'], 'style' => 'story', 'limit' => 10]],
         '@trust' => ['style' => 'dark'],
         '@newsletter' => ['style' => 'split'],
     ],

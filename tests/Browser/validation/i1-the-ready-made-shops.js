@@ -27,7 +27,7 @@ const PARTS = [
     ['RQ-909619664b', 'featured brands', 'brand_slider', 1, { links: 3 }],
     ['RQ-c718b651c3', 'two promotional banners', 'promotional_banner', 2, { links: 1, words: true }],
     ['RQ-e793384d4e', 'best sellers, new arrivals and the picks of the shop, on shelves and behind tabs', 'product_slider,product_tabs', 2, { links: 4, words: true }],
-    ['RQ-6f18b8ec3a', 'skin care, make-up, hair care and fragrances, a story each', 'editorial_collection', 4, { pictures: 1, links: 1, words: true }],
+    ['RQ-6f18b8ec3a', 'skin, body, hair and what is new, a story each', 'editorial_collection', 4, { pictures: 1, links: 1, words: true }],
     ['RQ-cbb3177870', 'premium beauty', 'split_banner', 1, { pictures: 1, links: 1, words: true }],
     ['RQ-3aaea7fb4a', 'editorial beauty content and a routine in steps', 'content_columns,routine', 2, { words: true }],
     ['RQ-6993080aeb', 'the season and the flash deal that runs', 'campaign_takeover,flash_deal', 2, { links: 1, words: true }],
@@ -35,7 +35,7 @@ const PARTS = [
     ['RQ-5dadcb3670', 'reviews that customers of the shop wrote', 'testimonials', 1, { words: true }],
     ['RQ-4a1329b638', 'trust and service', 'usp_strip', 1, { words: true }],
 ];
-const OWN_PAGES = ['skin-care', 'make-up', 'hair-care', 'perfumes', 'body-care', 'well-being', 'brands-a-z', 'brand-of-the-month', 'collections', 'season', 'gifts', 'offers', 'skin-care-guide', 'perfume-guide', 'brush-guide', 'our-story', 'help'];
+const OWN_PAGES = ['skin-care', 'sun-care', 'hair-care', 'body-care', 'sensitive-skin', 'evening-care', 'men-care', 'range', 'collections', 'season', 'gifts', 'offers', 'skin-care-guide', 'skin-type-guide', 'sun-care-guide', 'our-story', 'help'];
 
 const GOODS = "SELECT p.slug, c.slug AS department, b.slug AS brand FROM products p JOIN categories c ON c.id=p.category_id JOIN brands b ON b.id=p.brand_id WHERE p.storefront_country='SA' AND p.status=1 AND p.current_stock>5 AND p.product_type='physical' AND p.variation IN ('[]','') ORDER BY p.id DESC LIMIT 1";
 

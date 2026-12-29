@@ -1,17 +1,17 @@
 <?php
 
 return [
-    'title' => ['ar' => 'الهدايا', 'en' => 'Gifts'],
+    'title' => ['fr' => 'Cadeaux', 'it' => 'Regali', 'en' => 'Gifts', 'ar' => 'الهدايا'],
     'sections' => [
         ['split_banner', ['height' => 440], [
-            ['split', ['image' => ['picture' => 'wide-rose'], 'eyebrow' => ['ar' => 'الهدايا', 'en' => 'Gifts'], 'title' => ['ar' => 'هدية تعبّر عن اهتمامك', 'en' => 'A gift that shows you care'], 'body' => ['ar' => 'عطور وعناية ومكياج، اختر ما يشبه من تحب.', 'en' => 'Fragrance, care and make-up: choose what is most like them.'], 'button_text' => ['ar' => 'تسوّق الأكثر مبيعًا', 'en' => 'Shop best sellers'], 'link' => ['to' => 'collection', 'of' => 'best_selling']]],
+            ['split', ['image' => ['picture' => 'wide-sand'], 'eyebrow' => ['fr' => 'Cadeaux', 'it' => 'Regali', 'en' => 'Gifts', 'ar' => 'الهدايا'], 'title' => ['fr' => 'Un cadeau plein d’attention', 'it' => 'Un regalo che parla di attenzione', 'en' => 'A gift that shows you care', 'ar' => 'هدية تعبّر عن اهتمامك'], 'body' => ['fr' => 'Pour la peau, les cheveux ou le corps : choisissez ce qui leur ressemble.', 'it' => 'Per la pelle, i capelli o il corpo: scegli ciò che somiglia a loro.', 'en' => 'Skin, hair or body care: choose what is most like them.', 'ar' => 'للبشرة أو الشعر أو الجسم: اختر ما يشبه من تحب.'], 'button_text' => ['fr' => 'Voir les meilleures ventes', 'it' => 'Vedi i più venduti', 'en' => 'Shop best sellers', 'ar' => 'تسوّق الأكثر مبيعًا'], 'link' => ['to' => 'collection', 'of' => 'best_selling']]],
         ]],
-        ['interest_tiles', ['title' => ['ar' => 'لمن الهدية؟', 'en' => 'What do they love?'], 'style' => 'tiles', 'columns' => 3], [
-            ['interest', ['image' => ['picture' => 'tall-sand'], 'title' => ['ar' => 'لمحبي العطور', 'en' => 'Fragrance lovers'], 'link' => ['to' => 'category', 'of' => 'fragrance']]],
-            ['interest', ['image' => ['picture' => 'tall-rose'], 'title' => ['ar' => 'لعشاق المكياج', 'en' => 'Make-up fans'], 'link' => ['to' => 'category', 'of' => 'makeup']]],
-            ['interest', ['image' => ['picture' => 'tall-sage'], 'title' => ['ar' => 'للعناية والاسترخاء', 'en' => 'Care and calm'], 'link' => ['to' => 'category', 'of' => 'body']]],
+        ['interest_tiles', ['title' => ['fr' => 'Pour qui ?', 'it' => 'Per chi è?', 'en' => 'Who is it for?', 'ar' => 'لمن الهدية؟'], 'style' => 'tiles', 'columns' => 3], [
+            ['interest', ['image' => ['picture' => 'tall-sand'], 'title' => ['fr' => 'Pour les cheveux', 'it' => 'Per i capelli', 'en' => 'For the hair', 'ar' => 'للشعر'], 'link' => ['to' => 'category', 'of' => 'hair']]],
+            ['interest', ['image' => ['picture' => 'tall-sage'], 'title' => ['fr' => 'Pour le visage', 'it' => 'Per il viso', 'en' => 'For the face', 'ar' => 'للوجه'], 'link' => ['to' => 'category', 'of' => 'skin']]],
+            ['interest', ['image' => ['picture' => 'tall-ivory'], 'title' => ['fr' => 'Pour le corps', 'it' => 'Per il corpo', 'en' => 'For the body', 'ar' => 'للجسم'], 'link' => ['to' => 'category', 'of' => 'body']]],
         ]],
-        ['category_showcase', ['category_id' => ['category' => 'fragrance'], 'style' => 'rail']],
-        ['product_slider', ['title' => ['ar' => 'الأكثر مبيعًا', 'en' => 'Best sellers'], 'source' => 'best_selling', 'style' => 'grid', 'limit' => 8, 'columns' => 4]],
+        ['category_showcase', ['category_id' => ['category' => 'skin'], 'style' => 'rail']],
+        ['product_slider', ['title' => ['fr' => 'Meilleures ventes', 'it' => 'I più venduti', 'en' => 'Best sellers', 'ar' => 'الأكثر مبيعًا'], 'source' => 'best_selling', 'style' => 'grid', 'limit' => 8, 'columns' => 4]],
     ],
 ];

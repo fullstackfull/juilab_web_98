@@ -28,7 +28,7 @@ final class StarterThemeLibrary
     ) {
     }
 
-    /** @return array<string, array{name: string, label: string, hint: string, pages: array<string, array{ar: string, en: string}>}> */
+    /** @return array<string, array{name: string, label: string, hint: string, pages: array<string, array<string, string>>}> */
     public function all(): array
     {
         $ready = [];
@@ -100,7 +100,7 @@ final class StarterThemeLibrary
         ], array_keys(StarterDefinitions::parts()), StarterDefinitions::parts());
 
         foreach ($this->all() as $starter => $about) {
-            foreach (['home' => ['ar' => 'الصفحة الرئيسية', 'en' => 'Home page']] + $about['pages'] as $page => $title) {
+            foreach (['home' => ['fr' => 'Page d’accueil', 'it' => 'Pagina iniziale', 'en' => 'Home page', 'ar' => 'الصفحة الرئيسية']] + $about['pages'] as $page => $title) {
                 $shelf[] = [
                     'ready' => "{$starter}:{$page}", 'kind' => ThemeSavedPart::PAGE, 'name' => $this->content->said($title, $locale) . ' (' . $about['name'] . ')',
                     'types' => array_values(array_unique(array_column($this->pageOf(starter: $starter, page: $page), 'type'))),

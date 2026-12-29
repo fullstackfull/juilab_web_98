@@ -4,10 +4,10 @@ One engine, seven complete themes. Each is a set of real pages made of the compo
 
 | Theme | What it is made of |
 | --- | --- |
-| AURA Beauty House | A whole beauty shop: a home page of twenty sections, seventeen pages (six departments, brands, brand of the month, collections, a season, gifts, offers, guides to care, fragrance and brushes, our story, help) and an arrangement of the nineteen pages the shop already has, with its own demonstration pictures ([register](READY_PICTURES.md)) |
+| AURA Beauty House | A whole beauty shop: a home page of twenty sections, seventeen pages (skin, sun, hair and body care, sensitive skin, evening care, care for men, the range, collections, a season, gifts, offers, guides to care, skin types and the sun, our story, help) and an arrangement of the nineteen pages the shop already has, with its own demonstration pictures ([register](READY_PICTURES.md)) |
 | AURA Signature Glass | Glass panes, category tiles, one shelf per beauty category, editorial banner. Pages: offers, care guide, gifts, help, our story |
 | AURA Pure | Few, large things: split first screen, a statement, three products, chips |
-| AURA Evening | Dark by default, full-width first screen, scent and care |
+| AURA Evening | Dark by default, full-width first screen, body and skin care |
 | AURA Soft Beauty | Rose tones, routine in steps, category circles, tabs of products, reviews the shop really has |
 | AURA Celebration | Gifts, mosaic, today's deal, running coupons |
 | AURA Classic | Flat and dense, straight to the products. The look without glass or motion |
@@ -32,7 +32,7 @@ Open the draft in Theme Studio, replace the pictures and words, preview it in bo
 - A page of a theme (`/p/offers`) is an address of the shop once that theme is the one customers see. Until then it answers 404 to everybody but a preview.
 - Prices, offers, coupons, stock counts and reviews are never written into a theme. The sections that show them read them from the shop and stay out of the page when there is nothing to show.
 - The footer page is left empty on purpose. A themed footer replaces the built-in one, which carries the legal identity of the shop, so the starters only change how the built-in footer looks.
-- The Arabic and English texts are drafts and have not been approved by a native reader. They are in `app/Services/Theme/Starters`.
+- The texts are written for this shop, the shop of one brand, in French, Italian, English and Arabic. They are drafts and have not been approved by a native reader. A language they are not written in reads the English one. They are in `app/Services/Theme/Starters`.
 
 ## Where it lives
 
@@ -51,11 +51,11 @@ The parts of a shop page that take an order, a payment or a password (the basket
 | Announcement bar, header, search, mega menu | `announcement_bar` and the header of the look (Theme Studio → Header) |
 | Main campaign | `hero_banner` |
 | Quick category navigation | `category_grid`, as a rail |
-| Featured brands | `brand_slider`, `split_banner` to the directory |
+| The lines of the shop's own brand | `brand_slider`, in the Beauty House alone: the shop has one brand, so the other six show none |
 | Promotional banners | `promotional_banner`, twice |
 | Best sellers, trending, new arrivals, top rated, picked by the shop | `product_slider`, `product_tabs` |
-| Skin care, make-up, hair care, fragrances | `editorial_collection`, one each |
-| Premium beauty | `split_banner` |
+| Skin care, body care, hair care, what is new | `editorial_collection`, one each |
+| The story of the brand | `split_banner` |
 | Personal care, wellness | `promotional_banner` to the page of each |
 | Editorial beauty content | `content_columns`, `routine` |
 | Seasonal promotion | `campaign_takeover`, `flash_deal` when one runs |

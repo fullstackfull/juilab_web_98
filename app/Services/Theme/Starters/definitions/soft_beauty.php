@@ -4,8 +4,8 @@
 return [
     'home' => [
         ['hero_banner', ['hero_style' => 'split', 'height' => 540, 'height_mobile' => 480], [
-            ['slide', ['image' => ['picture' => 'wide-rose'], 'eyebrow' => ['ar' => 'لطيفة كل يوم', 'en' => 'Gentle every day'], 'title' => ['ar' => 'لحظة لك وحدك', 'en' => 'A moment of your own'], 'subtitle' => ['ar' => 'عناية ناعمة ومكياج بألوان هادئة.', 'en' => 'Soft care and make-up in quiet colours.'], 'button_text' => ['ar' => 'اكتشف المكياج', 'en' => 'Discover make-up'], 'link' => ['to' => 'category', 'of' => 'makeup']]],
-            ['slide', ['image' => ['picture' => 'wide-sage'], 'title' => ['ar' => 'بشرة مرتاحة', 'en' => 'Skin at ease'], 'button_text' => ['ar' => 'العناية بالبشرة', 'en' => 'Skin care'], 'link' => ['to' => 'category', 'of' => 'skin']]],
+            ['slide', ['image' => ['picture' => 'wide-sand'], 'eyebrow' => ['fr' => 'Chaque jour', 'it' => 'Ogni giorno', 'en' => 'Every day', 'ar' => 'كل يوم'], 'title' => ['fr' => 'Un moment à vous', 'it' => 'Un momento tutto tuo', 'en' => 'A moment of your own', 'ar' => 'لحظة لك وحدك'], 'subtitle' => ['fr' => 'Le soin en quelques gestes tranquilles.', 'it' => 'La cura in pochi gesti tranquilli.', 'en' => 'Care in a few quiet steps.', 'ar' => 'عناية في خطوات قليلة هادئة.'], 'button_text' => ['fr' => 'Découvrir les soins du corps', 'it' => 'Scopri la cura del corpo', 'en' => 'Discover body care', 'ar' => 'اكتشف العناية بالجسم'], 'link' => ['to' => 'category', 'of' => 'body']]],
+            ['slide', ['image' => ['picture' => 'wide-sage'], 'title' => ['fr' => 'Votre routine commence ici', 'it' => 'La tua routine comincia qui', 'en' => 'A calm routine starts here', 'ar' => 'روتين هادئ يبدأ من هنا'], 'button_text' => ['fr' => 'Soins de la peau', 'it' => 'Cura della pelle', 'en' => 'Skin care', 'ar' => 'العناية بالبشرة'], 'link' => ['to' => 'category', 'of' => 'skin']]],
         ]],
         ['category_grid', ['style' => 'circles', 'limit' => 8, 'columns' => 8, 'alignment' => 'center']],
         '@routine' => ['section_motion' => 'zoom'],
@@ -13,11 +13,10 @@ return [
         '@collections' => ['style' => 'circles'],
         '@picks' => [],
         ['content_columns', ['style' => 'card', 'columns' => 2, 'vertical' => 'middle'], [
-            ['column', ['image' => ['picture' => 'square-makeup'], 'title' => ['ar' => 'مكياج على راحتك', 'en' => 'Make-up at your own pace'], 'body' => ['ar' => 'ابدأ بلون واحد تحبه، ثم أضف ما يكمله.', 'en' => 'Begin with one colour you love, then add what completes it.'], 'button_text' => ['ar' => 'تسوّق المكياج', 'en' => 'Shop make-up'], 'link' => ['to' => 'category', 'of' => 'makeup']]],
-            ['column', ['image' => ['picture' => 'square-hair'], 'title' => ['ar' => 'شعر تعتني به', 'en' => 'Hair you look after'], 'body' => ['ar' => 'غسول وبلسم وزيوت تناسب نوع شعرك.', 'en' => 'Shampoo, conditioner and oils for your hair type.'], 'button_text' => ['ar' => 'العناية بالشعر', 'en' => 'Hair care'], 'link' => ['to' => 'category', 'of' => 'hair']]],
+            ['column', ['image' => ['picture' => 'square-skin'], 'title' => ['fr' => 'Commencez par un produit', 'it' => 'Comincia da un prodotto', 'en' => 'Begin with one product', 'ar' => 'ابدأ بمنتج واحد'], 'body' => ['fr' => 'Choisissez-en un adapté à votre type de peau, puis ajoutez ce qui le complète.', 'it' => 'Scegline uno adatto al tuo tipo di pelle, poi aggiungi ciò che lo completa.', 'en' => 'Choose one that suits your skin type, then add what completes it.', 'ar' => 'اختر ما يناسب نوع بشرتك، ثم أضف ما يكمله.'], 'button_text' => ['fr' => 'Découvrir les soins de la peau', 'it' => 'Scopri la cura della pelle', 'en' => 'Discover skin care', 'ar' => 'اكتشف العناية بالبشرة'], 'link' => ['to' => 'category', 'of' => 'skin']]],
+            ['column', ['image' => ['picture' => 'square-hair'], 'title' => ['fr' => 'Prendre soin de ses cheveux', 'it' => 'Capelli di cui ti prendi cura', 'en' => 'Hair you look after', 'ar' => 'شعر تعتني به'], 'body' => ['fr' => 'Shampooings et après-shampooings, selon votre type de cheveux.', 'it' => 'Shampoo e balsamo, in base al tipo di capelli.', 'en' => 'Shampoo and conditioner, by hair type.', 'ar' => 'غسول وبلسم بحسب نوع الشعر.'], 'button_text' => ['fr' => 'Soins des cheveux', 'it' => 'Cura dei capelli', 'en' => 'Hair care', 'ar' => 'العناية بالشعر'], 'link' => ['to' => 'category', 'of' => 'hair']]],
         ]],
-        ['testimonials', ['title' => ['ar' => 'من تقييمات المتسوقين', 'en' => 'From our customers’ reviews'], 'style' => 'cards']],
-        ['brand_slider', ['style' => 'story', 'limit' => 10]],
+        ['testimonials', ['title' => ['fr' => 'Les avis de nos clients', 'it' => 'Dalle recensioni dei clienti', 'en' => 'From our customers’ reviews', 'ar' => 'من تقييمات المتسوقين'], 'style' => 'cards']],
         '@trust' => ['style' => 'plain'],
         '@newsletter' => ['style' => 'panel'],
     ],
