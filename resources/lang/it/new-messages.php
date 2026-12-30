@@ -1313,7 +1313,7 @@ return [
 	'n_hours' => ':count ore',
 	'n_hours_n_minutes' => ':hours ore e :minutes minuti',
 	'n_issues' => ':count problemi',
-	'n_issues_n_affected' => ':count problemi · :affected interessati',
+	'n_issues_n_affected' => ':count problemi, :affected interessati',
 	'n_items_payment' => ':count articoli · :payment',
 	'n_lines_running_low' => ':count righe in esaurimento',
 	'n_minutes' => ':count minuti',
