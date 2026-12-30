@@ -1,0 +1,5 @@
+{
+    "(and :count more error)": "(et une autre erreur)",
+    "(and :count more errors)": "(et :count autres erreurs)",
+    "Search or": "Rechercher ou"
+}

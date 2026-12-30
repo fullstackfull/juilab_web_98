@@ -1,0 +1,19 @@
+<?php
+
+// Says where things are in this shop and promises nothing: periods, fees and conditions stay in the shop's own policies.
+return [
+    'title' => ['fr' => 'Aide', 'it' => 'Aiuto', 'en' => 'Help', 'ar' => 'المساعدة'],
+    'sections' => [
+        ['section_heading', ['title' => ['fr' => 'Comment pouvons-nous vous aider ?', 'it' => 'Come possiamo aiutarti?', 'en' => 'How can we help?', 'ar' => 'كيف يمكننا مساعدتك؟'], 'subtitle' => ['fr' => 'Les réponses aux questions les plus fréquentes.', 'it' => 'Le risposte alle domande più frequenti.', 'en' => 'Answers to what shoppers ask most.', 'ar' => 'إجابات عن أكثر ما يسأل عنه المتسوقون.'], 'alignment' => 'center', 'padding_bottom' => 8]],
+        ['faq', ['style' => 'panel'], [
+            ['qa', ['question' => ['fr' => 'Comment suivre ma commande ?', 'it' => 'Come seguo il mio ordine?', 'en' => 'How do I follow my order?', 'ar' => 'كيف أتابع طلبي؟'], 'answer' => ['fr' => 'Ouvrez « Mes commandes » dans votre compte pour voir où en est chaque commande, ou utilisez la page de suivi avec le numéro de commande et votre numéro de téléphone.', 'it' => 'Apri «I miei ordini» nel tuo account per vedere a che punto è ogni ordine, oppure usa la pagina di tracciamento con il numero dell’ordine e il tuo numero di telefono.', 'en' => 'Open “My orders” in your account to see where each order is, or use the order tracking page with your order number and phone number.', 'ar' => 'افتح «طلباتي» في حسابك لترى حالة كل طلب، أو استخدم صفحة تتبع الطلب برقم الطلب ورقم الجوال.']]],
+            ['qa', ['question' => ['fr' => 'Combien coûte la livraison ?', 'it' => 'Quanto costa la consegna?', 'en' => 'How much is delivery?', 'ar' => 'كم تكلفة التوصيل؟'], 'answer' => ['fr' => 'Les options de livraison et leur coût s’affichent lors de la commande, avant le paiement.', 'it' => 'Le opzioni di consegna e il loro costo sono mostrati al momento dell’ordine, prima del pagamento.', 'en' => 'Delivery options and their cost are shown at checkout, before you pay.', 'ar' => 'تظهر لك خيارات التوصيل وتكلفتها في صفحة إتمام الطلب قبل الدفع.']]],
+            ['qa', ['question' => ['fr' => 'Quels moyens de paiement puis-je utiliser ?', 'it' => 'Quali metodi di pagamento posso usare?', 'en' => 'Which payment methods can I use?', 'ar' => 'ما طرق الدفع المتاحة؟'], 'answer' => ['fr' => 'Les moyens disponibles sont indiqués lors de la commande.', 'it' => 'I metodi disponibili sono elencati al momento dell’ordine.', 'en' => 'The available methods are listed at checkout.', 'ar' => 'تجد الطرق المتاحة عند إتمام الطلب.']]],
+            ['qa', ['question' => ['fr' => 'Comment demander un retour ?', 'it' => 'Come chiedo un reso?', 'en' => 'How do I ask for a return?', 'ar' => 'كيف أطلب إرجاع منتج؟'], 'answer' => ['fr' => 'Ouvrez la commande dans votre compte et demandez un remboursement. Les conditions et les délais figurent dans la politique de remboursement.', 'it' => 'Apri l’ordine nel tuo account e chiedi il rimborso. Condizioni e termini sono scritti nella politica di rimborso.', 'en' => 'Open the order in your account and ask for a refund. The conditions and periods are written in the refund policy.', 'ar' => 'افتح الطلب من حسابك واطلب إرجاعه. الشروط والمدد مكتوبة في سياسة الإرجاع.']]],
+        ]],
+        ['button_group', ['arrangement' => 'row', 'alignment' => 'center', 'padding_top' => 0], [
+            ['button', ['title' => ['fr' => 'Parcourir les produits', 'it' => 'Sfoglia i prodotti', 'en' => 'Browse products', 'ar' => 'تصفّح المنتجات'], 'link' => ['to' => 'collection', 'of' => 'all'], 'style' => 'primary']],
+            ['button', ['title' => ['fr' => 'Toutes les catégories', 'it' => 'Tutte le categorie', 'en' => 'All categories', 'ar' => 'كل الأقسام'], 'link' => ['to' => 'collection', 'of' => 'all_categories'], 'style' => 'outline']],
+        ]],
+    ],
+];
