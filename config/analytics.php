@@ -7,8 +7,10 @@ return [
     |--------------------------------------------------------------------------
     | Turning this off stops all collection. Every screen then says so, rather
     | than showing zeros that read as "nothing happened".
+    |
+    | Off in this shop until its owner turns it on in the panel: it sells in the European Union, where a visit is not recorded unasked.
     */
-    'enabled' => env('ANALYTICS_ENABLED', true),
+    'enabled' => env('ANALYTICS_ENABLED', false),
 
     /*
     | Where events are written. Null means the application's own connection.
