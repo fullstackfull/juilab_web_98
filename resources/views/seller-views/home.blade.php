@@ -6,6 +6,7 @@
     use App\Services\Marketplace\OpenDoors;
     use App\Services\SellerCenter\Revenue;
     use App\Services\SellerCenter\Shell;
+    use App\Services\Storefront\StorefrontCurrency;
 
     $doors = app(OpenDoors::class);
     $mayReadTheMoney = $doors->may('finance.view');
@@ -30,7 +31,7 @@
         'labels' => $written($days > 31 ? 'j/n' : ($days > 7 ? 'j' : 'D')), 'marks' => $written('j M'), 'long' => $written('l j F'),
         'beforeLabels' => $written($days > 31 ? 'j/n' : ($days > 7 ? 'j' : 'D'), $days), 'beforeMarks' => $written('j M', $days), 'beforeLong' => $written('l j F', $days),
         'each' => $sold->map(fn (array $line): array => [
-            'text' => amountWithCode(0, $line['currency_code']), 'decimals' => strlen(explode('.', amountWithoutCode(0, $line['currency_code']))[1] ?? ''),
+            'text' => amountWithCode(0, $line['currency_code']), 'decimals' => blank($line['currency_code']) ? moneyDecimals() : app(StorefrontCurrency::class)->decimalsWrittenIn($line['currency_code']),
             'values' => $line['current'], 'before' => $compare ? $line['previous'] : [],
         ])->all(),
     ];

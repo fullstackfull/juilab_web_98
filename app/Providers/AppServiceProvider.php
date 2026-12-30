@@ -26,6 +26,7 @@ use App\Traits\CacheManagerTrait;
 use App\Traits\FileManagerTrait;
 use App\Traits\ThemeHelper;
 use App\Services\AuditLogger;
+use App\Services\Documents\SheetWriter;
 use App\Services\Localization\LanguageFileOfTheReader;
 use App\Services\Staff\StaffCountryScope;
 use App\Services\Staff\StaffModuleAccess;
@@ -89,6 +90,7 @@ use Illuminate\Support\Facades\Request;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\View;
 use Illuminate\Support\ServiceProvider;
+use Maatwebsite\Excel\Writer;
 
 ini_set('memory_limit', -1);
 ini_set('upload_max_filesize', '180M');
@@ -115,6 +117,8 @@ class AppServiceProvider extends ServiceProvider
         // without this line every one of those constructors received null and
         // every `$this->audit?->record()` in the marketplace was a silent no-op.
         $this->app->singleton(AuditLogger::class);
+
+        $this->app->bind(Writer::class, SheetWriter::class);
 
         // One read of the markets an operator has opened, for one request or one queued job and no longer: a worker that kept its first
         // answer would go on serving the markets of the hour it was started in. `StorefrontResolver::fromConfig()` is built on 169
