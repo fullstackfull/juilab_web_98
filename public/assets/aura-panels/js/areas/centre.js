@@ -196,7 +196,7 @@
         const sky = panels.skyline(field);
         const show = (index) => {
             const { text, decimals, values, before } = each[index];
-            const written = (value) => text.replace(/[\d,]+(?:\.\d+)?/, panels.amount(value, decimals));
+            const written = (value) => panels.like(text, value, decimals);
             part.classList.toggle('is-empty', ![...values, ...before].some((value) => value));
             part.querySelectorAll('[data-k-sum]').forEach((sum) => { sum.hidden = Number(sum.dataset.kSum) !== index; });
             field.dataset.kNothing = words.nothing;

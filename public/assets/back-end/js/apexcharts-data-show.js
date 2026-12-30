@@ -30,7 +30,7 @@ function getApexChart(){
             }
         ],
         labels: Object.values(label),
-        written: (value) => currencySymbol + (/\p{L}/u.test(currencySymbol) ? '\u00A0' : '') + auraPanels.amount(value)
+        written: (value) => auraPanels.signed(auraPanels.money(value), currencySymbol)
     });
     chart.render();
 }

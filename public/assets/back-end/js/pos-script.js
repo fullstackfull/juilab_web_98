@@ -505,17 +505,9 @@ function basicFunctionalityForCartSummary() {
                 $("#submit_order").prop("disabled", false);
             }
 
-            let amount = window.auraPanels.amount(GivenAmount - minimumAmount, decimalPoint);
-            let result = "";
-            const gap = /\p{L}/u.test(String(currencySymbol)) ? "\u00A0" : "";
+            const {money, signed} = window.auraPanels;
 
-            if (currencyPosition?.toString() === "left") {
-                result = currencySymbol + gap + amount;
-            } else {
-                result = amount + gap + currencySymbol;
-            }
-
-            $(".pos-change-amount-element").text(result);
+            $(".pos-change-amount-element").text(signed(money(GivenAmount - minimumAmount, decimalPoint), String(currencySymbol), {isLast: currencyPosition?.toString() !== "left"}));
         });
 }
 

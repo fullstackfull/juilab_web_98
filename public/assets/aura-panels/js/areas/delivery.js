@@ -152,7 +152,7 @@
             if (!said) return;
             said.hidden = !isThere;
             const figure = said.querySelector('b');
-            if (figure) figure.textContent = amount.toLocaleString('en');
+            if (figure) figure.textContent = window.auraPanels.money(amount, 0, 3);
         };
         whenChanged(form, () => {
             const least = amountOf('minimum_order_amount'), free = amountOf('free_delivery_over_amount');

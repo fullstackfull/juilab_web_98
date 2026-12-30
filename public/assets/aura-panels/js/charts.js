@@ -49,6 +49,8 @@
         return found;
     };
     const short = (value) => new Intl.NumberFormat(isRtl() ? 'ar-u-nu-latn' : 'en', Math.abs(value) >= 1e6 ? { notation: 'compact', maximumFractionDigits: 1 } : { maximumFractionDigits: 3 }).format(value);
+    // The scale beside a drawing: amounts in the marks of whoever reads them, a count (`isCount`) as counts are written everywhere.
+    const scaleOf = (isCount) => (isCount ? short : (value) => panels.inTheirHand(short(value)));
 
     const svg = (name, attributes = {}, ...children) => {
         const element = document.createElementNS(SVG, name);
@@ -121,7 +123,7 @@
             const base = line = Math.round(room.top + up * 1.04 * scale) + .5;
             const marks = [[0, base], ...steps(up).map((value) => [value, base - value * scale]), ...(down * scale > 30 ? [steps(down, 1)[0]] : []).filter(Boolean).map((value) => [value, base + value * scale])];
             pen.font = `500 12px ${inks.font}`;
-            room.start = Math.max(54, Math.ceil(Math.max(...marks.map(([value]) => pen.measureText(short(value)).width))) + 20);
+            room.start = Math.max(54, Math.ceil(Math.max(...marks.map(([value]) => pen.measureText(scaleOf(given.isCount)(value)).width))) + 20);
             unit = (w - room.start - room.end) / units;
             const [sand, high, before, shade, fall, fallLow, text, quiet, rule] = ['--p-sand', '--p-sand-hi', '--p-before', '--p-shade', '--p-fall', '--p-fall-lo', '--p-text', '--p-muted', '--p-line'].map(inks);
             const [first, second] = edges.map((edge) => room.start + (edge.value() + offset()) * unit);
@@ -146,7 +148,7 @@
             pen.direction = isRtl(host) ? 'rtl' : 'ltr';
             marks.forEach(([value, y]) => {
                 pen.fillStyle = ink(quiet);
-                pen.fillText(short(value), across(room.start - 10), y);
+                pen.fillText(scaleOf(given.isCount)(value), across(room.start - 10), y);
                 if (!value) return;
                 pen.strokeStyle = ink(rule);
                 pen.lineWidth = 1;
@@ -918,7 +920,7 @@
 
     // ==== Lines over time, for the pages that hand over their series ready made: { series: [{ name, data }], labels, written }.
     // Each line wears its colour, its name stands above, and every place says all its figures under a hand or from the keyboard.
-    const lineChart = (host, { series, labels, written }) => {
+    const lineChart = (host, { series, labels, written, isCount = false }) => {
         const room = { end: 12, top: 14, foot: 30 }, count = labels.length;
         const colours = series.map((line, index) => `var(--p-chart-${(index % 6) + 1})`);
         let on = -1, start = 48, paint = null;
@@ -931,12 +933,12 @@
             const base = height - room.foot, y = (value) => base - ((value - least) / (most - least)) * (base - room.top);
             const marks = [0, ...steps(most, 3)];
             pen.font = `500 12px ${inks.font}`;
-            start = Math.ceil(Math.max(...marks.map((value) => pen.measureText(short(value)).width))) + 16;
+            start = Math.ceil(Math.max(...marks.map((value) => pen.measureText(scaleOf(isCount)(value)).width))) + 16;
             pen.textBaseline = 'middle';
             pen.textAlign = isRtl(host) ? 'right' : 'left';
             marks.forEach((value) => {
                 pen.fillStyle = ink(inks('--p-muted'));
-                pen.fillText(short(value), isRtl(host) ? width : 0, y(value));
+                pen.fillText(scaleOf(isCount)(value), isRtl(host) ? width : 0, y(value));
                 pen.fillStyle = ink(inks('--p-line'));
                 pen.fillRect(isRtl(host) ? room.end : start, Math.round(y(value)), width - start - room.end, 1);
             });

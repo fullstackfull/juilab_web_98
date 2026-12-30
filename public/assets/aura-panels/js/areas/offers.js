@@ -7,8 +7,7 @@
         const form = bench.querySelector('form');
         const part = (name) => example.querySelector(`[data-k-${name}]`);
         const figure = (name) => Number(form.elements[name]?.value) || 0;
-        const nothing = example.dataset.kNothing, zero = nothing.match(/\d[\d.,]*/)[0], places = (zero.split('.')[1] || '').length;
-        const written = (amount) => nothing.replace(zero, amount.toLocaleString('en-US', { minimumFractionDigits: places, maximumFractionDigits: places }));
+        const written = (amount) => window.auraPanels.like(example.dataset.kNothing, amount);
         const show = () => {
             const isDelivery = form.elements.coupon_type.value === 'free_delivery', isShare = form.elements.discount_type.value === 'percentage';
             const [basket, discount, most, times] = ['min_purchase', 'discount', 'max_discount', 'limit'].map(figure);

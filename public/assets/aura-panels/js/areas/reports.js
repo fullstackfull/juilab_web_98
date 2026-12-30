@@ -2,7 +2,7 @@
 (() => {
     'use strict';
 
-    const { onStart, whenChanged, skyline, amount } = window.auraPanels;
+    const { onStart, whenChanged, skyline, like } = window.auraPanels;
     const KEPT = 'k-report-money';
 
     onStart('[data-k-when-asked]', (when) => {
@@ -39,13 +39,13 @@
             part.classList.toggle('is-empty', !isSold);
             part.dataset.kNothing = words.nothing;
             if (!isSold) return;
-            const decimals = (block.text.match(/\.(\d+)\D*$/) || ['', ''])[1].length, isCompared = hasSold(block.before);
+            const isCompared = hasSold(block.before);
             legend.hidden = !isCompared;
             sky.show({
                 name: words.name, ordersName: words.orders, words: period.words, labels: period.labels, marks: period.marks, longLabels: period.long_labels,
                 values: block.values, back: [], orders: block.orders, before: isCompared ? block.before : [], backBefore: [], ordersBefore: isCompared ? block.orders_before : [],
                 beforeLabels: period.before_labels, beforeMarks: period.before_marks, beforeLongLabels: period.before_long_labels,
-                written: (value) => block.text.replace(/[\d,]+(?:\.\d+)?/, amount(value, decimals)),
+                written: (value) => like(block.text, value),
             });
         };
         part.addEventListener('k-report:money', show);

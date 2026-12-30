@@ -35,7 +35,7 @@
                 said.replaceChildren(...(isWhole ? [] : [[words.visits, given.values], [words.orders, given.orders]]).map(([name, line]) => Object.assign(document.createElement('span'), { textContent: `${name}: ${amount(sum(line.slice(from, to + 1)), 0)}` })));
             },
         });
-        sky.show({ ...given, name: words.visits, ordersName: words.orders, words: words.whole, written: (value) => amount(value, 0) });
+        sky.show({ ...given, isCount: true, name: words.visits, ordersName: words.orders, words: words.whole, written: (value) => amount(value, 0) });
     });
 
     // A spring that is asked for shows where its own water runs.

@@ -85,7 +85,7 @@
         const given = JSON.parse(field.dataset.monChart);
         if (given.kind === 'tide') return tide(field, given);
         field.removeAttribute('role');
-        skyline(field).show({ ...given, back: given.back.length ? given.back : undefined, written: (value) => new Intl.NumberFormat('en').format(value) });
+        skyline(field).show({ ...given, isCount: true, back: given.back.length ? given.back : undefined, written: (value) => new Intl.NumberFormat('en').format(value) });
     });
 
     // A task under the pointer lights its beads on the clock, and a bead opens its task.

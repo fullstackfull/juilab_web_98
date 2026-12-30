@@ -69,8 +69,12 @@
     };
 
     // ---- figures. The page, or the server, writes the amount; here it is only split into its currency, its whole part and its fraction, and counted up to.
-    // It ends on exactly the words it was given.
+    // It ends on exactly the words it was given. A bare count is written with commas between its thousands in every language, and is not taken for an amount.
     const AMOUNT = /^(\D*?)([\d,]+)(\.\d+)?(\D*)$/;
+    const AMOUNT_WITH_A_COMMA = /^(\D*?)(\d{1,3}(?:[.\u00a0\u202f]\d{3})+|\d+)(,\d+)?(\D*)$/;
+    const COUNT = /^[1-9]\d{0,2}(?:,\d{3})+$/;
+    const isTheirs = (words) => panels.inTheirHand('.') === ',' && !COUNT.test(words) && AMOUNT_WITH_A_COMMA.test(words);
+    const partsOf = (words) => words.match(isTheirs(words) ? AMOUNT_WITH_A_COMMA : AMOUNT) || [];
 
     // The style sheets work the size of a figure out from its digits, and leave the room a short currency takes in the letters they were drawn with. A longer sum,
     // another currency or other letters take more: what is still wider than its place is written that much smaller, and never runs under its neighbour. It is
@@ -105,7 +109,7 @@
     // The letters may arrive after the figure, and are then wider or narrower than those it was measured in.
     document.fonts?.addEventListener('loadingdone', () => figures.forEach((elements) => elements.forEach(fit)));
     const writeFigure = (element, words) => {
-        const [, before = '', whole, fraction = '', after = ''] = String(words).trim().match(AMOUNT) || [];
+        const [, before = '', whole, fraction = '', after = ''] = partsOf(String(words).trim());
         if (whole === undefined) { element.textContent = words; return null; }
         const parts = [];
         const add = (className, text) => {
@@ -124,7 +128,7 @@
         element.replaceChildren(line);
         element.style.setProperty('--k-digits', whole.length + fraction.length * .5);
         keepFitting(element);
-        return { whole, fraction, wholeText, fractionText, shown: Number(whole.replaceAll(',', '') + fraction) };
+        return { whole, fraction, wholeText, fractionText, isTheirs: isTheirs(String(words).trim()), shown: Number(whole.replace(/\D/g, '') + fraction.replace(',', '.')) };
     };
     const counters = new WeakMap();
     const count = (element, value, words, { speed = 15 } = {}) => {
@@ -144,8 +148,8 @@
                 // The words may be shortened, "217.2K" for 217,168: what is shown is the same share of the words as the value has reached of its goal.
                 const share = counter.value ? now / counter.value : 0;
                 const [whole, part] = panels.amount(Math.max(0, written.shown * share), Math.max(0, written.fraction.length - 1)).split('.');
-                written.wholeText.nodeValue = whole;
-                if (written.fractionText) written.fractionText.nodeValue = `.${part}`;
+                written.wholeText.nodeValue = written.isTheirs ? panels.inTheirHand(whole) : whole;
+                if (written.fractionText) written.fractionText.nodeValue = `${written.fraction[0]}${part}`;
             }, { speed, near: 8e-4 });
             counters.set(element, counter);
         }

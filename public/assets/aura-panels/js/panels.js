@@ -11,6 +11,24 @@
         return Number(value).toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
     };
 
+    // An amount of money, as the server writes it (App\Services\Localization\AmountInWords): "1 234,50 €" in French, "1.234,50 €" in Italian, "€1,234.50" to every
+    // other reader. `money` is the figure alone, `signed` the figure beside its sign, `moneyIn` reads an amount the page has written and `like` writes another in its words.
+    const HAND = { fr: { ',': '\u00a0', '.': ',' }, it: { ',': '.', '.': ',' } }[root.lang.split('-')[0]] || null;
+    const FIGURE = HAND ? /\d(?:[\d.\u00a0\u202f]*\d)?(?:,\d+)?/ : /\d[\d,]*(?:\.\d+)?/;
+    const inTheirHand = (written) => (HAND ? written.replace(/[,.]/g, (mark) => HAND[mark]) : written);
+    const money = (value, decimals, most = decimals) => inTheirHand(most === decimals ? amount(value, decimals) : Number(value).toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: most }));
+    const signed = (written, sign, { isLast = false, gap = /\p{L}/u.test(sign) ? '\u00a0' : '' } = {}) => {
+        if (!sign) return written;
+        if (HAND) return `${written}\u00a0${sign}`;
+        return isLast ? `${written}${gap}${sign}` : `${sign}${gap}${written}`;
+    };
+    const moneyIn = (words) => {
+        const [figure] = String(words).match(FIGURE) || [''];
+        const [whole, fraction = ''] = figure.split(HAND ? ',' : '.');
+        return { figure, decimals: fraction.length, value: figure === '' ? null : Number(`${whole.replace(/\D/g, '')}.${fraction}`) };
+    };
+    const like = (words, value, decimals = moneyIn(words).decimals) => String(words).replace(FIGURE, () => money(value, decimals));
+
     // What the server says, as an object. A refused or ended session answers with a page of HTML and the status 200, which is no answer.
     const ask = async (address, { body } = {}) => {
         const headers = { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' };
@@ -24,7 +42,7 @@
 
     // Arabic is written with and without its marks, and French without its accents where somebody is in haste: a name must be found either way.
     const plain = (words) => words.toLocaleLowerCase().replace(/œ/g, 'oe').normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g, '').replace(/[\u0622\u0623\u0625]/g, '\u0627').replace(/\u0629/g, '\u0647').replace(/\u0649/g, '\u064a').trim();
-    window.auraPanels = { token, chartColours, amount, ask, plain };
+    window.auraPanels = { token, chartColours, amount, money, signed, moneyIn, like, inTheirHand, ask, plain };
 
     const folded = 'aura-panels-folded';
     const foldedGroups = () => {

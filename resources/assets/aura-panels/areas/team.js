@@ -10,18 +10,17 @@
         const moneys = [...form.querySelectorAll('[name="currency_code"][type="radio"]')];
         const said = form.querySelector('[data-k-said]');
         const all = form.querySelector('[data-k-all]');
-        const figure = /\d[\d,]*(?:\.(\d+))?/;
         const written = () => (moneys.length ? moneys.find((money) => money.checked)?.dataset.held : (form.querySelector('[data-k-held]') || form.parentElement.querySelector('[data-k-held]'))?.textContent) || '';
         const unit = form.querySelector('[data-k-unit]');
         const count = () => {
             if (unit && moneys.length) unit.textContent = moneys.find((money) => money.checked)?.value || '';
             const held = written();
-            const [found, decimals = ''] = held.match(figure) || [];
-            const has = found ? Number(found.replaceAll(',', '')) : 0;
+            const { value, decimals } = panels.moneyIn(held);
+            const found = value !== null, has = value || 0;
             const left = has - Number(amount.value || 0);
-            const isTooMuch = Boolean(found) && left < -1e-9;
+            const isTooMuch = found && left < -1e-9;
             all.hidden = !has;
-            all.value = has.toFixed(decimals.length);
+            all.value = has.toFixed(decimals);
             amount.setCustomValidity(isTooMuch ? form.dataset.kMore : '');
             said.classList.toggle('is-too-much', isTooMuch);
             said.textContent = '';
@@ -31,7 +30,7 @@
             else {
                 const rest = document.createElement('b');
                 rest.className = 'k-num';
-                rest.textContent = held.trim().replace(figure, left.toLocaleString('en-US', { minimumFractionDigits: decimals.length, maximumFractionDigits: decimals.length }));
+                rest.textContent = panels.like(held.trim(), left);
                 said.append(`${form.dataset.kLeft}: `, rest);
             }
         };

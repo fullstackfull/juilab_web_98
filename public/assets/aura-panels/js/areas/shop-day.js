@@ -3,7 +3,7 @@
     'use strict';
 
     const panels = window.auraPanels;
-    const { onStart, skyline, table, amount } = panels;
+    const { onStart, skyline, table, like } = panels;
 
     // The currency somebody looks at stays when they turn to another period.
     let lookedAt = '';
@@ -13,7 +13,7 @@
         const sky = skyline(field);
         const show = (index) => {
             const { text, decimals, income, commission } = each[index];
-            const written = (value) => text.replace(/[\d,]+(?:\.\d+)?/, amount(value, decimals));
+            const written = (value) => like(text, value, decimals);
             part.classList.toggle('is-empty', !income.some((value) => value) && !commission.some((value) => value));
             field.dataset.kNothing = words.nothing;
             sky.show({

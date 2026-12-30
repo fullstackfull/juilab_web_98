@@ -5,8 +5,7 @@
     const panels = window.auraPanels;
     const { amount, ask, change, count, create, light, onStart, sum, sweep, waits } = panels;
 
-    const FIGURE = /[\d,]+(?:\.\d+)?/;
-    const like = (words, decimals) => (value) => words.replace(FIGURE, amount(value, decimals));
+    const like = (words, decimals) => (value) => panels.like(words, value, decimals);
     const percentOf = (now, before) => (before > 0 ? ((now - before) / before) * 100 : null);
     const fresh = (host) => {
         const next = host.cloneNode(false);

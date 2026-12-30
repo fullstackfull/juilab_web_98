@@ -2,7 +2,8 @@
 (() => {
     'use strict';
 
-    const { onStart } = window.auraPanels;
+    const { money, onStart, signed } = window.auraPanels;
+    const beside = (currency, amount, most) => signed(money(amount, 2, most), currency.trim().toUpperCase(), { gap: '\u00a0' });
 
     // One kind is open at a time; without this script the kinds stand under one another.
     onStart('[data-k-kinds]', (kinds) => {
@@ -42,7 +43,7 @@
             // What each way does to the money, where the cost of one unit is known to the reader.
             [['kept', kept], ['gone', gone]].forEach(([way, field]) => {
                 const said = form.querySelector(`[data-k-goes="${way}"]`);
-                if (said) { said.textContent = `${form.dataset.kMoney}\u00a0${(Number(form.dataset.kEach) * count(field)).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 3 })}`; }
+                if (said) { said.textContent = beside(form.dataset.kMoney, Number(form.dataset.kEach) * count(field), 3); }
             });
         };
         const balance = (written, other) => { if (of && count(written) <= of) other.value = of - count(written); draw(); };
@@ -58,7 +59,7 @@
     onStart('[data-k-copying]', (form) => {
         const pane = form.querySelector('[data-k-adds-up]'), part = (name) => pane.querySelector(`[data-k-sum="${name}"]`);
         const parts = 1e6, read = (field) => (field && field.value !== '' && Number.isFinite(Number(field.value)) ? Math.round(Number(field.value) * parts) : null);
-        const said = (units) => (units === null ? '—' : `${form.elements.currency.value.trim().toUpperCase()}\u00a0${(units / parts).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 6 })}`.trim());
+        const said = (units) => (units === null ? '—' : beside(form.elements.currency.value, units / parts, 6));
         const compare = () => {
             const typed = [...form.querySelectorAll('[data-k-line-amount]')].map(read).filter((amount) => amount !== null);
             const lines = typed.length ? typed.reduce((sum, amount) => sum + amount, 0) : null, says = read(form.elements.subtotal) ?? read(form.elements.total);
@@ -99,7 +100,7 @@
         const part = (name) => paper.querySelector(`[data-k-reads-${name}]`), field = (name) => form.elements[name];
         const chosen = (list) => (list.value === '' ? '' : list.selectedOptions[0].textContent.trim());
         const figure = (text) => (text === '' || !Number.isFinite(Number(text)) ? '—' : Number(text).toLocaleString('en-US', { maximumFractionDigits: 6 }));
-        const money = (text) => (text === '' || !Number.isFinite(Number(text)) ? '—' : `${form.dataset.currency}\u00a0${Number(text).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 6 })}`);
+        const written = (text) => (text === '' || !Number.isFinite(Number(text)) ? '—' : beside(form.dataset.currency, Number(text), 6));
         const say = (sentence, values) => Object.entries(values).reduce((said, [name, value]) => said.replace(`:${name}`, value), sentence);
         const make = (tag, text, ...within) => {
             const [name, ...classes] = tag.split('.'), made = document.createElement(name);
@@ -118,26 +119,26 @@
         const stairs = (name, upTo, unit, extra, step) => {
             const steps = rows(name), highest = Math.max(0, ...steps.map((one) => Number(one.amount) || 0));
             const drawn = steps.map((one) => {
-                const stair = make('li', null, number(money(one.amount)), make('i', null), make('span', `${upTo} ${figure(one.limit)}`));
+                const stair = make('li', null, number(written(one.amount)), make('i', null), make('span', `${upTo} ${figure(one.limit)}`));
                 stair.style.setProperty('--k-high', highest ? Math.floor((Number(one.amount) || 0) / highest * 100) : 0);
                 return stair;
             });
-            const beyond = field(extra).value === '' ? make('p.k-rule-price__beyond.is-open', words.beyond) : make('p.k-rule-price__beyond', `${words.eachExtra} ${figure(field(step).value)} ${unit}: `, number(money(field(extra).value)));
+            const beyond = field(extra).value === '' ? make('p.k-rule-price__beyond.is-open', words.beyond) : make('p.k-rule-price__beyond', `${words.eachExtra} ${figure(field(step).value)} ${unit}: `, number(written(field(extra).value)));
             return steps.length ? [how(), make('ol.k-rule-stairs', null, ...drawn), beyond] : [how()];
         };
         const tiers = (name, fromTo, fromOn, said, price) => [how(), make('ol.k-rule-tiers', null, ...rows(name).map((tier) => make('li', null,
             make('span', say(tier.to === '' ? fromOn : fromTo, { from: said(tier.from), to: said(tier.to) })), number(price(tier)), ...(tier.mode ? [make('small', chosen(tier.mode))] : []))))];
         const price = {
             percent: () => sum(number(`${figure(field('percent').value)}%`), make('span', chosen(select)), ...clamps()),
-            percent_plus_fixed: () => sum(number(`${figure(field('percent').value)}%`), make('i', '+'), number(money(field('amount').value)), make('span', chosen(select)), ...clamps()),
-            per_day: () => sum(number(money(field('amount').value)), make('span', chosen(select)), make('small', chosen(field('multiply_by')))),
+            percent_plus_fixed: () => sum(number(`${figure(field('percent').value)}%`), make('i', '+'), number(written(field('amount').value)), make('span', chosen(select)), ...clamps()),
+            per_day: () => sum(number(written(field('amount').value)), make('span', chosen(select)), make('small', chosen(field('multiply_by')))),
             by_weight: () => stairs('weight_steps', words.upToKg, words.kg, 'extra_per_kg', 'extra_step_kg'),
             by_volume: () => stairs('volume_steps', words.upToM3, words.m3, 'extra_per_m3', 'extra_step_m3'),
-            by_zone: () => [how(), make('ul.k-rule-places', null, ...rows('zones').map((zone) => make('li', null, make('b', zone.name || words.place), make('span', [zone.cities, zone.countries].filter(Boolean).join(', ')), make('strong.k-num', money(zone.amount)))))],
-            tiered_quantity: () => tiers('quantity_tiers', words.unitsFromTo, words.unitsFromOn, figure, (tier) => money(tier.amount)),
-            tiered_value: () => tiers('value_tiers', words.valueFromTo, words.valueFromOn, money, (tier) => (tier.percent === '' ? money(tier.amount) : `${figure(tier.percent)}%`)),
+            by_zone: () => [how(), make('ul.k-rule-places', null, ...rows('zones').map((zone) => make('li', null, make('b', zone.name || words.place), make('span', [zone.cities, zone.countries].filter(Boolean).join(', ')), make('strong.k-num', written(zone.amount)))))],
+            tiered_quantity: () => tiers('quantity_tiers', words.unitsFromTo, words.unitsFromOn, figure, (tier) => written(tier.amount)),
+            tiered_value: () => tiers('value_tiers', words.valueFromTo, words.valueFromOn, written, (tier) => (tier.percent === '' ? written(tier.amount) : `${figure(tier.percent)}%`)),
         };
-        const clamps = () => [['min', words.least], ['max', words.most]].filter(([name]) => field(name).value !== '').map(([name, word]) => make('small', `${word}: `, number(money(field(name).value))));
+        const clamps = () => [['min', words.least], ['max', words.most]].filter(([name]) => field(name).value !== '').map(([name, word]) => make('small', `${word}: `, number(written(field(name).value))));
 
         const conditions = () => {
             const typed = [...form.querySelectorAll('[data-k-condition]')].filter((input) => input.value.trim() !== '').map((input) => [input.dataset.kCondition, input.value.split(/[,;\u060C\n]+/).map((one) => one.trim()).filter(Boolean)]);
@@ -153,7 +154,7 @@
             part('what').classList.toggle('is-open', !what);
             part('name').textContent = name;
             part('name').hidden = name === '';
-            part('price').replaceChildren(...(method === '' ? [make('p.k-ruling__open', part('price').dataset.nothing)] : (price[method] ?? (() => sum(number(money(field('amount').value)), make('span', chosen(select)))))()));
+            part('price').replaceChildren(...(method === '' ? [make('p.k-ruling__open', part('price').dataset.nothing)] : (price[method] ?? (() => sum(number(written(field('amount').value)), make('span', chosen(select)))))()));
             part('when').classList.toggle('is-always', !asked.length);
             part('when').replaceChildren(...(asked.length ? asked.map(([word, values]) => make('li', null, make('span', `${word}:`), ...values.map((value) => make('b', value)))) : [make('li', part('when').dataset.always)]));
             part('out').hidden = document.getElementById('is_active').checked;
@@ -212,7 +213,7 @@
         const add = () => {
             const worth = typed('quantity') * (typed('unit_cost') + typed('landed_unit_cost'));
             sum.hidden = !(worth > 0);
-            sum.querySelector('b').textContent = `${document.getElementById('currency').value.trim().toUpperCase()}\u00a0${worth.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 3 })}`.trim();
+            sum.querySelector('b').textContent = beside(document.getElementById('currency').value, worth, 3);
         };
         form.addEventListener('input', add);
         add();

@@ -25,10 +25,15 @@
     };
     const each = (part, selector, name, work) => [...(part.matches && part.matches(selector) ? [part] : []), ...part.querySelectorAll(selector)].forEach((element) => first(element, name) && work(element));
     const DIGIT = /[0-9\u0660-\u0669]/;
+    /* The marks of an amount as the server writes it (App\Services\Localization\AmountInWords): "1 234,50 €" in French, "1.234,50 €" in Italian, "€1,234.50" elsewhere. */
+    const MARKS = { fr: ["\u00a0", ","], it: [".", ","] }[root.lang.split("-")[0]] || [",", "."];
+    const FIGURE = MARKS[1] === "," ? /(\d(?:[\d.\u00a0\u202f]*\d)?)(,\d+)?/ : /([\d,\u066c\u0660-\u0669]+)([.\u066b][\d\u0660-\u0669]+)?/;
+    const AMOUNT = new RegExp(`^(\\D*)${FIGURE.source}(\\D*)$`);
+    const written = (value, decimals) => value.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals }).replace(/[,.]/g, (mark) => MARKS[mark === "," ? 0 : 1]);
 
     /** Writes `text` where an amount stands, digit by digit; what is left there is exactly the text that was given, in the parts <x-lk.price> has. */
     const roll = (element, text) => {
-        const wanted = String(text).trim(), before = element.textContent.trim(), parts = /^(\D*)([\d,\u066c\u0660-\u0669]+)([.\u066b][\d\u0660-\u0669]+)?(\D*)$/.exec(wanted);
+        const wanted = String(text).trim(), before = element.textContent.trim(), parts = AMOUNT.exec(wanted);
         if (before === wanted) return;
         const write = () => {
             if (!parts || !element.classList.contains("lk-price__now")) return void (element.textContent = wanted);
@@ -550,8 +555,8 @@
         const page = document.querySelector(".add-to-cart-details-form"), button = pair.querySelector("[data-lk-pair-add]"), said = pair.querySelector("[data-lk-pair-said]");
         const items = [...pair.querySelectorAll("[data-lk-pair-item]")].map((row) => ({ row, told: JSON.parse(row.querySelector("script").textContent), tick: row.querySelector(".lk-pair__tick") }));
         const pictures = pair.querySelectorAll(".lk-pair__pictures li"), own = items[0].row;
-        const NUMBER = /\d[\d,]*(\.\d+)?/;
-        const amount = (price) => Number(price.match(NUMBER)[0].replaceAll(",", ""));
+        const figureOf = (price) => FIGURE.exec(price) || ["", "", ""];
+        const amount = (price) => { const [, whole, fraction = ""] = figureOf(price); return Number(whole.replace(/\D/g, "") + fraction.replace(",", ".")); };
         const costs = ({ row, told }) => costOf(told, (name) => (row.querySelector(`select[name="${CSS.escape(name)}"]`) || {}).value || "");
         const wanted = () => items.filter((item) => (!item.tick || item.tick.checked) && (costs(item) || {}).is_there);
 
@@ -564,9 +569,9 @@
                 pictures[place].classList.toggle("is-out", !wanted().includes(item));
             });
             const some = wanted(), first = some.length ? costs(some[0]).price : "";
-            const decimals = ((first.match(NUMBER) || [])[1] || ".").length - 1;
+            const decimals = (figureOf(first)[2] || ".").length - 1;
             const total = some.reduce((sum, item) => sum + amount(costs(item).price) * Number(item.row.dataset.quantity), 0);
-            pair.querySelector("[data-lk-pair-total]").textContent = first.replace(NUMBER, total.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals }));
+            pair.querySelector("[data-lk-pair-total]").textContent = first.replace(FIGURE, () => written(total, decimals));
             button.disabled = !some.length;
         };
         const ask = async (key, { row }, more = {}) => {

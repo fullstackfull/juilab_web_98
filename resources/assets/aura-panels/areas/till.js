@@ -98,7 +98,7 @@
             const tens = 10 ** (String(Math.floor(sum)).length - 1);
             const likely = [...new Set([tens / 2, tens, tens * 5, tens * 10].map((note) => Math.ceil(sum / note) * note))].filter((note) => note > sum && note >= 1).slice(0, 2);
             [sum, ...likely].forEach((note) => {
-                const button = create('button', 'k-num', new Intl.NumberFormat('en', note === sum ? { minimumFractionDigits: (field.min.split('.')[1] || '').length } : {}).format(note));
+                const button = create('button', 'k-num', panels.money(note, note === sum ? (field.min.split('.')[1] || '').length : 0, 3));
                 button.type = 'button';
                 button.dataset.kNote = note;
                 button.addEventListener('click', () => {
