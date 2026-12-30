@@ -204,6 +204,10 @@
     </div>
 @endsection
 
+@php
+    $amountPattern = $amountInWords->besideItsSign(figure: '1', sign: getCurrencySymbol(currencyCode: getCurrencyCode()), isSignFirst: true, gap: '');
+    $amountMarks = [',' => $amountInWords->asItsReadersWrite(written: ','), '.' => $amountInWords->asItsReadersWrite(written: '.')];
+@endphp
 @push('script')
 <script>
     "use strict";
@@ -233,8 +237,8 @@
     if (toDateEl.value)   fromDateEl.max = toDateEl.value;
 
     var amountDecimals = {{ moneyDecimals(type: 'web') }};
-    var amountPattern = @json($amountInWords->besideItsSign(figure: '1', sign: getCurrencySymbol(currencyCode: getCurrencyCode()), isSignFirst: true, gap: ''));
-    var amountMarks = { ',': @json($amountInWords->asItsReadersWrite(written: ',')), '.': @json($amountInWords->asItsReadersWrite(written: '.')) };
+    var amountPattern = @json($amountPattern);
+    var amountMarks = @json($amountMarks);
     var writtenAmount = function (value) {
         var figure = Number(value).toLocaleString('en-US', { minimumFractionDigits: amountDecimals, maximumFractionDigits: amountDecimals });
         return amountPattern.replace('1', function () { return figure.replace(/[,.]/g, function (mark) { return amountMarks[mark]; }); });

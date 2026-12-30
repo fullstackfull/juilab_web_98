@@ -899,7 +899,7 @@ if (!function_exists('getFormatCurrency')) {
         foreach ($suffixes as $suffix => $factor) {
             if ($amount >= $factor) {
                 $div = $amount / $factor;
-                $formattedValue = amountInFigures(amount: $div, decimals: 1) . $suffix;
+                $formattedValue = app(AmountInWords::class)->asItsReadersWrite(written: number_format($div, 1)) . $suffix;
                 break;
             }
         }
