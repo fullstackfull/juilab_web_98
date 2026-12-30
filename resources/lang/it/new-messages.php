@@ -21171,4 +21171,5 @@ return [
 	'trendyol_storefront_TR' => 'Turchia',
 	'this_item_cannot_be_returned_here_so_ask_the_shop' => 'Questo articolo non può essere restituito da qui. Contatta il negozio',
 	'this_order_has_not_been_paid_so_there_is_nothing_to_refund' => 'Questo ordine non è ancora stato pagato, quindi non c\'è nulla da rimborsare',
+	'switch_the_wallet_of_the_customers_on_first_or_the_reward_cannot_reach_them' => 'Attiva prima il portafoglio dei clienti, altrimenti il premio non può arrivare loro.',
 ];
