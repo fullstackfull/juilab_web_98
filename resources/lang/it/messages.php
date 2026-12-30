@@ -5302,7 +5302,7 @@ return [
 	'identity_type' => 'Tipo di documento d\'identità',
 	'if_Flat,_discount_amount_will_be_set_as_fixed_amount._If_Percentage,_discount_amount_will_be_set_as_percentage' => 'Se Fisso, lo sconto sarà impostato come importo fisso. Se Percentuale, lo sconto sarà impostato come percentuale',
 	'if_Flat,_discount_amount_will_be_set_as_fixed_amount._If_Percentage,_discount_amount_will_be_set_as_percentage.' => 'Se Fisso, lo sconto sarà impostato come importo fisso. Se Percentuale, lo sconto sarà impostato come percentuale.',
-	'if_GST_number_is_disabled_here_it_will_not_show_in_invoice' => 'Se il numero GST è disattivato qui, non verrà mostrato nella fattura',
+	'if_GST_number_is_disabled_here_it_will_not_show_in_invoice' => 'Il codice fiscale non comparirà sulle fatture di questo venditore',
 	'if_a_country_name_is_not_entered,_it_will_not_appear_as_an_option_for_shipping_in_that_country.' => 'Se il nome di un paese non viene inserito, non apparirà come opzione di spedizione per quel paese.',
 	'if_a_postal_code_is_not_listed,_you_will_not_deliver_there.' => 'Se un codice postale non è presente nell\'elenco, non effettuerai consegne in quella zona.',
 	'if_a_theme_was_not_activated_upon_upload,_activation_is_required_after_selection.' => 'Se un tema non è stato attivato al momento del caricamento, è necessario attivarlo dopo averlo selezionato.',

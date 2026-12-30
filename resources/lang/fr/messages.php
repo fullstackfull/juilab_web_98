@@ -5446,7 +5446,7 @@ return [
 	'Enter_Validity' => 'Saisir la validité',
 	'owner_name' => 'Nom du propriétaire',
 	'bank_information' => 'Informations bancaires',
-	'if_GST_number_is_disabled_here_it_will_not_show_in_invoice' => 'Si le numéro de TVA est désactivé ici, il n\'apparaîtra pas sur la facture',
+	'if_GST_number_is_disabled_here_it_will_not_show_in_invoice' => 'Le numéro fiscal ne figurera pas sur les factures de ce vendeur',
 	'Add_a_note_for_the_admin_that_will_be_displayed_while_you_are_in_vacation_mode.' => 'Ajoutez une note pour l\'administrateur, affichée pendant votre mode vacances.',
 	'refunded_request_updated_successfully!!' => 'La demande de remboursement a bien été mise à jour !!',
 	'Select_the_preferred_vacation_dates_when_you_will_not_be_available_to_fulfill_orders' => 'Sélectionnez les dates de vacances pendant lesquelles vous ne pourrez pas traiter les commandes',

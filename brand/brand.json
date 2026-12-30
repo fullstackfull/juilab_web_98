@@ -22,7 +22,7 @@
             "in_arabic": "بلكس العربي",
             "id": "ibm_plex_sans_arabic",
             "file": "ibm-plex-sans-arabic",
-            "static": "IBMPlexSansArabic",
+            "static": "JuveLabSansArabic",
             "stand_in": "100%",
             "measure": {
                 "size-adjust": "100%",
