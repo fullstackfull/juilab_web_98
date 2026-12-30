@@ -6788,7 +6788,7 @@ return [
 	'storefront_stop_mode_maintenance' => 'Maintenance',
 	'storefront_stop_mode_redirect' => 'Redirection',
 	'storefronts' => 'Vitrines',
-	'storefronts_are_switched_off_so_nothing_reads_these_decisions_yet' => 'Les vitrines sont désactivées (GCC_STOREFRONTS_ENABLED) : rien ne lit encore ces décisions.',
+	'storefronts_are_switched_off_so_nothing_reads_these_decisions_yet' => 'La vente dans plusieurs pays est désactivée : aucune de ces décisions n’est encore appliquée.',
 	'the_day_is_too_late_the_latest_moment_a_text_can_take_effect_utc' => 'Le jour est trop tardif. Dernier moment où un texte peut entrer en vigueur (UTC)',
 	'the_default_storefront_is_active_without_a_record_and_can_only_be_paused_browse_only' => 'La vitrine par défaut est active sans enregistrement et ne peut être mise en pause qu\'en consultation seule.',
 	'the_stop_is_expected_to_end' => 'Fin prévue de l\'interruption',

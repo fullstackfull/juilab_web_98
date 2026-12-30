@@ -34,7 +34,7 @@
 
     @stack('css_or_js')
 
-    @include(VIEW_FILE_NAMES['robots_meta_content_partials'])
+    @include(VIEW_FILE_NAMES['robots_meta_content_partials'], ['pictureOfTheShop' => \App\Services\Seo\PictureOnASharedLink::firstOf()])
 
     <link rel="stylesheet" href="{{ theme_asset(path: 'public/assets/front-end/css/home.css') }}"/>
     <link rel="stylesheet" href="{{ theme_asset(path: 'public/assets/front-end/css/responsive1.css') }}"/>
@@ -178,7 +178,7 @@
 
 <span id="password-error-message" data-max-character="{{translate('at_least_8_characters').'.'}}" data-uppercase-character="{{translate('at_least_one_uppercase_letter_').'(A...Z)'.'.'}}" data-lowercase-character="{{translate('at_least_one_lowercase_letter_').'(a...z)'.'.'}}"
       data-number="{{translate('at_least_one_number').'(0...9)'.'.'}}" data-symbol="{{translate('at_least_one_symbol').'(!...%)'.'.'}}"></span>
-<span class="system-default-country-code" data-value="{{ \App\Services\Storefront\StorefrontCatalog::countryOfTheVisitor() ?? getWebConfig(name: 'country_code') ?? 'us' }}"></span>
+<span class="system-default-country-code" data-value="{{ \App\Services\Storefront\StorefrontCatalog::countryOfTheVisitor() ?? getWebConfig(name: 'country_code') ?? \App\Services\Storefront\HomeCountry::code() }}"></span>
 <span id="system-session-direction" data-value="{{ session()->get('direction') ?? 'ltr' }}"></span>
 
 <span id="is-request-customer-auth-sign-up" data-value="{{ Request::is('customer/auth/sign-up*') ? 1:0 }}"></span>

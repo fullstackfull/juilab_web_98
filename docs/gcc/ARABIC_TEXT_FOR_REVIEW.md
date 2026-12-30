@@ -26289,7 +26289,7 @@ current head after each merge; it is reproducible, so it is not frozen.
 | `resources/lang/ae/new-messages.php` | `signature` | جوفيلاب سيجنتشر |
 | `resources/lang/ae/new-messages.php` | `aura_signature_glass` | جوفيلاب سيغنتشر غلاس |
 | `resources/lang/ae/new-messages.php` | `aura_pure_ivory` | جوفيلاب الصفاء |
-| `resources/lang/ae/new-messages.php` | `aura_forest` | جوفيلاب المساء |
+| `resources/lang/ae/new-messages.php` | `aura_forest` | جوفيلاب في المساء |
 | `resources/lang/ae/new-messages.php` | `aura_soft_beauty` | جوفيلاب النعومة |
 | `resources/lang/ae/new-messages.php` | `aura_celebration` | جوفيلاب الاحتفال |
 | `resources/lang/ae/new-messages.php` | `aura_classic` | جوفيلاب الكلاسيكي |
@@ -26813,7 +26813,7 @@ $best = ['product_slider', ['title' => ['fr' => 'Meilleures ventes', 'it' => 'I 
 `app/Services/Theme/Starters/definitions/forest.php`
 
 ```php
-['slide', ['image' => ['picture' => 'wide-forest'], 'eyebrow' => ['fr' => AuraIdentity::NAME . ', le soir', 'it' => AuraIdentity::NAME . ', la sera', 'en' => AuraIdentity::NAME . ' Evening', 'ar' => 'جوفيلاب المساء'], 'title' => ['fr' => 'Le soin de fin de journée', 'it' => 'La cura di fine giornata', 'en' => 'Care at the end of the day', 'ar' => 'عناية في آخر اليوم'], 'button_text' => ['fr' => 'Voir la gamme', 'it' => 'Vedi la gamma', 'en' => 'See the range', 'ar' => 'تصفّح التشكيلة'], 'link' => ['to' => 'collection', 'of' => 'all'], 'align' => 'center', 'overlay' => 60]],
+['slide', ['image' => ['picture' => 'wide-forest'], 'eyebrow' => ['fr' => AuraIdentity::NAME . ', le soir', 'it' => AuraIdentity::NAME . ', la sera', 'en' => AuraIdentity::NAME . ' Evening', 'ar' => 'جوفيلاب في المساء'], 'title' => ['fr' => 'Le soin de fin de journée', 'it' => 'La cura di fine giornata', 'en' => 'Care at the end of the day', 'ar' => 'عناية في آخر اليوم'], 'button_text' => ['fr' => 'Voir la gamme', 'it' => 'Vedi la gamma', 'en' => 'See the range', 'ar' => 'تصفّح التشكيلة'], 'link' => ['to' => 'collection', 'of' => 'all'], 'align' => 'center', 'overlay' => 60]],
 ['product_slider', ['title' => ['fr' => 'Meilleures ventes', 'it' => 'I più venduti', 'en' => 'Best sellers', 'ar' => 'الأكثر مبيعًا'], 'source' => 'best_selling', 'style' => 'carousel', 'limit' => 10]],
 ['banner_strip', ['overlay' => 64, 'image' => ['picture' => 'wide-sand'], 'eyebrow' => ['fr' => 'Soins du corps', 'it' => 'Cura del corpo', 'en' => 'Body care', 'ar' => 'العناية بالجسم'], 'title' => ['fr' => 'La même attention, pour tout le corps', 'it' => 'La stessa cura, per tutto il corpo', 'en' => 'The same care, for the whole body', 'ar' => 'العناية نفسها للجسم كله'], 'link' => ['to' => 'category', 'of' => 'body'], 'button_text' => ['fr' => 'Découvrir les soins du corps', 'it' => 'Scopri la cura del corpo', 'en' => 'Discover body care', 'ar' => 'اكتشف العناية بالجسم'], 'width' => 'full', 'height' => 460]],
 ```
