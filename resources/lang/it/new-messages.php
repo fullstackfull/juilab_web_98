@@ -23793,4 +23793,7 @@ return [
 	'only_visitors_who_may_be_measured_are_counted' => 'Vengono conteggiati solo i visitatori che possono essere misurati.',
 	'each_visitor_is_counted_once_and_an_order_that_was_cancelled_or_came_back_is_left_out' => 'Ogni visitatore viene conteggiato una sola volta. Un ordine annullato o reso è escluso.',
 	'a_product_belongs_to_the_part_it_was_taken_from_last_within_a_day' => 'Un prodotto è attribuito all\'ultima parte da cui è stato preso, entro un giorno.',
+	'the_employee_who_asked_for_this_has_no_open_account_any_more' => 'The employee who asked for this has no open account any more',
+	'the_employee_who_asked_for_this_may_not_change_products_any_more' => 'The employee who asked for this may not change products any more',
+	'the_employee_who_asked_for_this_does_not_work_with_the_country_of_this_product_now' => 'The employee who asked for this does not work with the country of this product now',
 ];
