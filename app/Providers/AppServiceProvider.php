@@ -30,6 +30,7 @@ use App\Traits\ThemeHelper;
 use App\Services\AuditLogger;
 use App\Services\Documents\SheetWriter;
 use App\Services\Localization\LanguageFileOfTheReader;
+use App\Services\Profiles\ProfileSettings;
 use App\Services\Staff\StaffCountryScope;
 use App\Services\Staff\StaffModuleAccess;
 use App\Services\Seo\StorefrontPageMeta;
@@ -132,6 +133,7 @@ class AppServiceProvider extends ServiceProvider
         $this->app->scoped(MarketsAnOperatorHasOpened::class);
         $this->app->scoped(SettingsInHand::class);
         $this->app->scoped(AccountAtAGlance::class);
+        $this->app->scoped(ProfileSettings::class);
 
         // One engine, one ordered set of producers. Registered here rather than discovered, so the
         // order the Action Center falls back on is explicit and a new producer is a deliberate act.
