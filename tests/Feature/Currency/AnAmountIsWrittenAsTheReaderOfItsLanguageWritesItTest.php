@@ -62,6 +62,20 @@ class AnAmountIsWrittenAsTheReaderOfItsLanguageWritesItTest extends TestCase
         return ['French' => ['fr'], 'Italian' => ['it'], 'English' => ['en'], 'Arabic' => ['sa']];
     }
 
+    #[TestWith(['fr', "12,5\u{A0}%", "+7\u{A0}%"])]
+    #[TestWith(['it', '12,5%', '+7%'])]
+    #[TestWith(['en', '12.5%', '+7%'])]
+    #[TestWith(['sa', '12.5%', '+7%'])]
+    public function test_a_part_of_a_hundred_follows_the_language_and_a_file_keeps_it(string $language, string $half, string $whole): void
+    {
+        session()->put('local', $language);
+
+        $this->assertSame($half, percentInFigures(figure: 12.5));
+        $this->assertSame($half, percentInFigures(figure: '12.5'));
+        $this->assertSame($whole, percentInFigures(figure: '+7'));
+        $this->assertSame('12.5%', app(AmountInWords::class)->asAFileKeepsThem(callback: static fn (): string => percentInFigures(figure: 12.5)));
+    }
+
     #[DataProvider('languages')]
     public function test_every_writer_of_money_follows_the_language(string $language): void
     {

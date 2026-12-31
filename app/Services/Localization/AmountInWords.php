@@ -45,6 +45,14 @@ final class AmountInWords
         };
     }
 
+    /** A part of a hundred: "12.5%", "12,5 %" in French, "12,5%" in Italian. */
+    public function percent(string|int|float|null $figure): string
+    {
+        $gap = !$this->isForAFile && NumberInWords::partsThePercentSign(language: $this->language()) ? "\u{00A0}" : '';
+
+        return $this->asItsReadersWrite(written: (string) $figure) . $gap . '%';
+    }
+
     /**
      * A written amount in four parts: what stands before it, its whole, its fraction with the mark before it, and what stands after it.
      *

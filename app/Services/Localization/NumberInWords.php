@@ -17,6 +17,12 @@ final class NumberInWords
         return Str::chopEnd(number_format($number, 1, $point, $thousands), "{$point}0");
     }
 
+    /** French keeps a space before the sign, Italian writes it at the figure as English does. */
+    public static function partsThePercentSign(string $language): bool
+    {
+        return $language === 'fr';
+    }
+
     public static function hasMarksOfItsOwn(string $language): bool
     {
         return isset(self::MARKS[$language]);

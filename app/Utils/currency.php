@@ -377,6 +377,14 @@ if (!function_exists('amountInFigures')) {
     }
 }
 
+if (!function_exists('percentInFigures')) {
+    /** A part of a hundred as the readers of this page write one, the decimals it came with and no more: "12.5%", "12,5 %" in French. */
+    function percentInFigures(string|int|float|null $figure): string
+    {
+        return app(AmountInWords::class)->percent(figure: $figure);
+    }
+}
+
 if (!function_exists('setCurrencySymbol')) {
     /**
      * The one place an amount and the sign of its currency are put together, in the hand of the reader's language ({@see AmountInWords}).
@@ -945,13 +953,13 @@ if (!function_exists('getProductPriceByType')) {
                 $clearanceSale = $product['clearanceSale'] ?? $product['clearance_sale'];
                 if ($clearanceSale['discount_type'] == 'percentage') {
                     $amount = round($clearanceSale['discount_amount'], (!empty($decimalPointSettings) ? $decimalPointSettings : 0));
-                    return $result == 'value' ? $amount : $amount . '%';
+                    return $result == 'value' ? $amount : percentInFigures(figure: $amount);
                 } else if ($clearanceSale['discount_type'] == 'flat') {
                     return $result == 'value' ? $clearanceSale['discount_amount'] : webCurrencyConverter(amount: $clearanceSale['discount_amount']);
                 }
             } else if (isset($product['discount_type']) && $product['discount_type'] == 'percent') {
                 $amount = round($product['discount'], (!empty($decimalPointSettings) ? $decimalPointSettings : 0));
-                return $result == 'value' ? $amount : $amount . '%';
+                return $result == 'value' ? $amount : percentInFigures(figure: $amount);
             } else if (isset($product['discount_type']) && $product['discount_type'] == 'flat') {
                 return $result == 'value' ? $product['discount'] : webCurrencyConverter(amount: $product['discount']);
             }

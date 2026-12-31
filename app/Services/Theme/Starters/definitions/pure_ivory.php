@@ -13,7 +13,7 @@ return [
         '@story' => ['height' => 560],
         ['category_grid', ['style' => 'chips', 'limit' => 10, 'alignment' => 'center']],
         ['product_slider', ['title' => ['fr' => 'Nouveautés', 'it' => 'Nuovi arrivi', 'en' => 'New arrivals', 'ar' => 'وصل حديثًا'], 'source' => 'new_arrival', 'style' => 'spotlight', 'limit' => 5, 'heading_style' => 'editorial']],
-        ['divider', ['style' => 'ornament', 'tone' => 'accent', 'length' => 30]],
+        ['divider', ['style' => 'ornament', 'tone' => 'accent', 'length' => 30, 'alignment' => 'center']],
         '@trust' => ['style' => 'plain'],
         '@newsletter' => ['style' => 'inline', 'alignment' => 'center'],
     ],

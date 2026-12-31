@@ -12,7 +12,7 @@
     <div class="k-ribbon" aria-hidden="true">
         @foreach ($ways as $way => [$words, $slice])
             @if ($inAll > 0 && ($payment_data[$way] ?? 0) > 0)
-                <i @class(['k-ribbon__part', 'is-hatched' => $way === 'pending_withdraw']) data-k-slice="{{ $slice }}" style="--k-share: {{ round($payment_data[$way] / $inAll * 100, 2) }}" data-k-tip="{{ translate($words) }}" data-k-tip-note="{{ round($payment_data[$way] / $inAll * 100, 1) }}%"></i>
+                <i @class(['k-ribbon__part', 'is-hatched' => $way === 'pending_withdraw']) data-k-slice="{{ $slice }}" style="--k-share: {{ round($payment_data[$way] / $inAll * 100, 2) }}" data-k-tip="{{ translate($words) }}" data-k-tip-note="{{ percentInFigures(figure: round($payment_data[$way] / $inAll * 100, 1)) }}"></i>
             @endif
         @endforeach
     </div>

@@ -65,7 +65,7 @@
                             <dl>
                                 <div><dt>{{ translate('supplier_cost') }}</dt><dd class="k-num">{{ $row['cost'] !== null ? besideItsCode(written: amountInFigures(amount: $row['cost'], decimals: $decimals), currencyCode: $currency) : '—' }}</dd></div>
                                 <div><dt>{{ translate('margin') }}</dt><dd class="k-num">@if ($row['marginPercent'] !== null)
-                                    <x-k.badge :tone="$row['margin'] <= 0 || ($config->get('min_margin_percent') && $row['marginPercent'] < (float) $config->get('min_margin_percent')) ? 'danger' : 'success'">{{ amountInFigures(amount: $row['margin'], decimals: $decimals) }} ({{ $row['marginPercent'] }}%)</x-k.badge>
+                                    <x-k.badge :tone="$row['margin'] <= 0 || ($config->get('min_margin_percent') && $row['marginPercent'] < (float) $config->get('min_margin_percent')) ? 'danger' : 'success'">{{ amountInFigures(amount: $row['margin'], decimals: $decimals) }} ({{ percentInFigures(figure: $row['marginPercent']) }})</x-k.badge>
                                 @else — @endif</dd></div>
                                 <div><dt>{{ translate('selling_price') }}</dt><dd class="k-num">{{ $row['sellingPrice'] !== null ? besideItsCode(written: amountInFigures(amount: $row['sellingPrice'], decimals: $decimals), currencyCode: $currency) : '—' }}</dd></div>
                             </dl>
@@ -102,7 +102,7 @@
             <section>
                 <h2 class="k-title">{{ translate('profit_margin') }}</h2>
                 <p>{{ translate('m5azn_margin_limitation') }}</p>
-                @if ($least > 0)<p><b>{{ translate('minimum_margin_percent') }}: <span class="k-num">{{ $config->get('min_margin_percent') }}%</span></b></p>@endif
+                @if ($least > 0)<p><b>{{ translate('minimum_margin_percent') }}: <span class="k-num">{{ percentInFigures(figure: $config->get('min_margin_percent')) }}</span></b></p>@endif
             </section>
         </div>
     </div>
