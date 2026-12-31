@@ -275,7 +275,7 @@ final class CouponCountry
         foreach ($coupons as $coupon) {
             $amounts[data_get($coupon, 'id')] = [
                 'discount' => data_get($coupon, 'discount_type') === 'percentage'
-                    ? data_get($coupon, 'discount') . '%'
+                    ? percentInFigures(figure: data_get($coupon, 'discount'))
                     : $write((float) data_get($coupon, 'discount')),
                 'maximumDiscount' => data_get($coupon, 'max_discount') > 0 ? $write((float) data_get($coupon, 'max_discount')) : null,
                 'minimumPurchase' => $write((float) data_get($coupon, 'min_purchase')),

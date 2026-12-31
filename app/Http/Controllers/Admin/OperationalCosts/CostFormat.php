@@ -38,7 +38,7 @@ final class CostFormat
 
     public static function percent(Money|string|null $percent): string
     {
-        return $percent === null || $percent === '' ? self::DASH : Money::of($percent)->toDisplay() . '%';
+        return $percent === null || $percent === '' ? self::DASH : percentInFigures(figure: Money::of($percent)->toDisplay());
     }
 
     /** What is left of a sale, named: the sign stays after its figure inside an Arabic sentence. */
