@@ -24956,4 +24956,5 @@ return [
 	'features_papers' => 'Documents et chiffres',
 	'features_connections' => 'Connexions',
 	'features_safety' => 'Sécurité',
+	'your_sign_in_is_over_sign_in_again' => 'Votre session est terminée. Connectez-vous de nouveau.',
 ];
